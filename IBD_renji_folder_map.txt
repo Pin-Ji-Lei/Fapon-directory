@@ -199,3 +199,672 @@ Path to the directory: /home/leipinji/results/IBD_renji
     └── QC_summary_detected_genes.png
 
 28 directories, 168 files
+
+######
+Path to the directory: /mnt/disk02/projects/ibd_renji
+######
+├── htseqCount
+│   ├── RJ-01_htseqCount.tsv
+│   ├── RJ-02_htseqCount.tsv
+│   ├── RJ-04_htseqCount.tsv
+│   ├── RJ_05_htseqCount.tsv
+│   ├── RJ_06_htseqCount.tsv
+│   ├── RJ_07_htseqCount.tsv
+│   ├── RJ_08_htseqCount.tsv
+│   ├── RJ_09_htseqCount.tsv
+│   ├── RJ_10_htseqCount.tsv
+│   ├── RJ_11_htseqCount.tsv
+│   ├── RJ_12_htseqCount.tsv
+│   ├── RJ_13_htseqCount.tsv
+│   ├── RJ_14_htseqCount.tsv
+│   ├── RJ_15_htseqCount.tsv
+│   ├── RJ_16_htseqCount.tsv
+│   ├── RJ_17_htseqCount.tsv
+│   ├── RJ_18_htseqCount.tsv
+│   ├── RJ_19_htseqCount.tsv
+│   ├── RJ_20_htseqCount.tsv
+│   ├── RJ_21_htseqCount.tsv
+│   ├── RJ_22_htseqCount.tsv
+│   ├── RJ_24_htseqCount.tsv
+│   ├── RJ_26_htseqCount.tsv
+│   ├── RJ_28_htseqCount.tsv
+│   ├── RJ_29_htseqCount.tsv
+│   ├── RJ_31_htseqCount.tsv
+│   ├── RJ_32_htseqCount.tsv
+│   ├── RJ_34_htseqCount.tsv
+│   ├── RJ_36_htseqCount.tsv
+│   ├── RJ_37_2_htseqCount.tsv
+│   ├── RJ_37_htseqCount.tsv
+│   ├── RJ_38_htseqCount.tsv
+│   ├── RJ_40_htseqCount.tsv
+│   ├── RJ_41_htseqCount.tsv
+│   ├── RJ_43_htseqCount.tsv
+│   ├── RJ_45_htseqCount.tsv
+│   ├── RJ_46_htseqCount.tsv
+│   ├── RJ_47_htseqCount.tsv
+│   ├── RJ_48_htseqCount.tsv
+│   ├── RJ_49_htseqCount.tsv
+│   ├── RJ_50_htseqCount.tsv
+│   └── RJ_51_htseqCount.tsv
+├── ibd_renji_htseq.csv
+├── nf_test
+│   ├── config.yaml
+│   ├── data
+│   │   └── bam_list.txt
+│   ├── results
+│   │   ├── bam
+│   │   │   ├── RJ-01.markdup.sorted_0.25.bam -> ../../work/25/36aa31de8cabd4c6912a6ed10a1a54/RJ-01.markdup.sorted_0.25.bam
+│   │   │   ├── RJ-01.markdup.sorted_0.5.bam -> ../../work/31/c3eabe05f75d3d31db48df951c68f6/RJ-01.markdup.sorted_0.5.bam
+│   │   │   ├── RJ-01.markdup.sorted_0.75.bam -> ../../work/08/5170019e9f055ebc2760c238560c15/RJ-01.markdup.sorted_0.75.bam
+│   │   │   ├── RJ-01.markdup.sorted_1.0.bam -> ../../work/88/db0096188c81cd8b6a0da81f6511b9/RJ-01.markdup.sorted_1.0.bam
+│   │   │   ├── RJ-02.markdup.sorted_0.25.bam -> ../../work/3f/4f814491c5000998ebadd5ad5e735d/RJ-02.markdup.sorted_0.25.bam
+│   │   │   ├── RJ-02.markdup.sorted_0.5.bam -> ../../work/02/be91beafa9811bdee85e3b90d0eec4/RJ-02.markdup.sorted_0.5.bam
+│   │   │   ├── RJ-02.markdup.sorted_0.75.bam -> ../../work/43/5ab2e43dada6c39485e5fabd2a8a14/RJ-02.markdup.sorted_0.75.bam
+│   │   │   ├── RJ-02.markdup.sorted_1.0.bam -> ../../work/f1/2f4b258b6347dd61499e7be9c83a44/RJ-02.markdup.sorted_1.0.bam
+│   │   │   ├── RJ-04.markdup.sorted_0.25.bam -> ../../work/8c/45f2a83d3857faa894ee3522c42b44/RJ-04.markdup.sorted_0.25.bam
+│   │   │   ├── RJ-04.markdup.sorted_0.5.bam -> ../../work/59/950ab5bd425a645064b7a45953e9f9/RJ-04.markdup.sorted_0.5.bam
+│   │   │   ├── RJ-04.markdup.sorted_0.75.bam -> ../../work/9e/8c8bfea000fef8da47e2b0dfbe3951/RJ-04.markdup.sorted_0.75.bam
+│   │   │   ├── RJ-04.markdup.sorted_1.0.bam -> ../../work/a4/2a5f3c4c4e62fb20807f2e0757b2a7/RJ-04.markdup.sorted_1.0.bam
+│   │   │   ├── RJ_05.markdup.sorted_0.25.bam -> ../../work/46/beaa2b3f9869840f2a26fd0ecfba91/RJ_05.markdup.sorted_0.25.bam
+│   │   │   ├── RJ_05.markdup.sorted_0.5.bam -> ../../work/33/797ab70e42ba0bd4874dfa9c9f5830/RJ_05.markdup.sorted_0.5.bam
+│   │   │   ├── RJ_05.markdup.sorted_0.75.bam -> ../../work/92/2c9cf024bbab26e37785e341e7d65b/RJ_05.markdup.sorted_0.75.bam
+│   │   │   ├── RJ_05.markdup.sorted_1.0.bam -> ../../work/de/1d5cd6de74d80454b90c5b018143d3/RJ_05.markdup.sorted_1.0.bam
+│   │   │   ├── RJ_06.markdup.sorted_0.25.bam -> ../../work/74/2fd4d6f576b3fff305fe8e3c4bb4ed/RJ_06.markdup.sorted_0.25.bam
+│   │   │   ├── RJ_06.markdup.sorted_0.5.bam -> ../../work/44/9a25d3b3ffd90b8f073b98f55c0e76/RJ_06.markdup.sorted_0.5.bam
+│   │   │   ├── RJ_06.markdup.sorted_0.75.bam -> ../../work/c4/a9980e07e69c84cdba3fe5c009790c/RJ_06.markdup.sorted_0.75.bam
+│   │   │   ├── RJ_06.markdup.sorted_1.0.bam -> ../../work/c7/e1934062c0288296704386adfcfc4d/RJ_06.markdup.sorted_1.0.bam
+│   │   │   ├── RJ_07.markdup.sorted_0.25.bam -> ../../work/19/bfa807d303faf00efc08b1f8843605/RJ_07.markdup.sorted_0.25.bam
+│   │   │   ├── RJ_07.markdup.sorted_0.5.bam -> ../../work/0f/5b8cc34a81c5c5aa6381dba0800cd5/RJ_07.markdup.sorted_0.5.bam
+│   │   │   ├── RJ_07.markdup.sorted_0.75.bam -> ../../work/70/ca6aef3c271117cadf079d453c8bc3/RJ_07.markdup.sorted_0.75.bam
+│   │   │   ├── RJ_07.markdup.sorted_1.0.bam -> ../../work/5d/4990bf8c43220457d2cf4203fe82f4/RJ_07.markdup.sorted_1.0.bam
+│   │   │   ├── RJ_08.markdup.sorted_0.25.bam -> ../../work/cd/bcc992b6d83c9830187c6df4358b04/RJ_08.markdup.sorted_0.25.bam
+│   │   │   ├── RJ_08.markdup.sorted_0.5.bam -> ../../work/83/5a56e98199dfd039e3522e134060f4/RJ_08.markdup.sorted_0.5.bam
+│   │   │   ├── RJ_08.markdup.sorted_0.75.bam -> ../../work/d7/509277d0b5bbdb65a16ae696c6aae2/RJ_08.markdup.sorted_0.75.bam
+│   │   │   └── RJ_08.markdup.sorted_1.0.bam -> ../../work/cd/88a5594c467ffb363c921086e80dab/RJ_08.markdup.sorted_1.0.bam
+│   │   ├── featurecounts
+│   │   │   ├── RJ-01.markdup.sorted_0.25_fc.txt
+│   │   │   ├── RJ-01.markdup.sorted_0.5_fc.txt
+│   │   │   ├── RJ-01.markdup.sorted_0.75_fc.txt
+│   │   │   ├── RJ-01.markdup.sorted_1.0_fc.txt
+│   │   │   ├── RJ-02.markdup.sorted_0.25_fc.txt
+│   │   │   ├── RJ-02.markdup.sorted_0.5_fc.txt
+│   │   │   ├── RJ-02.markdup.sorted_0.75_fc.txt
+│   │   │   ├── RJ-02.markdup.sorted_1.0_fc.txt
+│   │   │   ├── RJ-04.markdup.sorted_0.25_fc.txt
+│   │   │   ├── RJ-04.markdup.sorted_0.5_fc.txt
+│   │   │   ├── RJ-04.markdup.sorted_0.75_fc.txt
+│   │   │   ├── RJ-04.markdup.sorted_1.0_fc.txt
+│   │   │   ├── RJ_05.markdup.sorted_0.25_fc.txt
+│   │   │   ├── RJ_05.markdup.sorted_0.5_fc.txt
+│   │   │   ├── RJ_05.markdup.sorted_0.75_fc.txt
+│   │   │   ├── RJ_05.markdup.sorted_1.0_fc.txt
+│   │   │   ├── RJ_06.markdup.sorted_0.25_fc.txt
+│   │   │   ├── RJ_06.markdup.sorted_0.5_fc.txt
+│   │   │   ├── RJ_06.markdup.sorted_0.75_fc.txt
+│   │   │   ├── RJ_06.markdup.sorted_1.0_fc.txt
+│   │   │   ├── RJ_07.markdup.sorted_0.25_fc.txt
+│   │   │   ├── RJ_07.markdup.sorted_0.5_fc.txt
+│   │   │   ├── RJ_07.markdup.sorted_0.75_fc.txt
+│   │   │   ├── RJ_07.markdup.sorted_1.0_fc.txt
+│   │   │   ├── RJ_08.markdup.sorted_0.25_fc.txt
+│   │   │   ├── RJ_08.markdup.sorted_0.5_fc.txt
+│   │   │   ├── RJ_08.markdup.sorted_0.75_fc.txt
+│   │   │   └── RJ_08.markdup.sorted_1.0_fc.txt
+│   │   ├── htseq
+│   │   │   ├── RJ-01.markdup.sorted_0.25_htseq.txt
+│   │   │   ├── RJ-01.markdup.sorted_0.5_htseq.txt
+│   │   │   ├── RJ-01.markdup.sorted_0.75_htseq.txt
+│   │   │   ├── RJ-01.markdup.sorted_1.0_htseq.txt
+│   │   │   ├── RJ-02.markdup.sorted_0.25_htseq.txt
+│   │   │   ├── RJ-02.markdup.sorted_0.5_htseq.txt
+│   │   │   ├── RJ-02.markdup.sorted_0.75_htseq.txt
+│   │   │   ├── RJ-02.markdup.sorted_1.0_htseq.txt
+│   │   │   ├── RJ-04.markdup.sorted_0.25_htseq.txt
+│   │   │   ├── RJ-04.markdup.sorted_0.5_htseq.txt
+│   │   │   ├── RJ-04.markdup.sorted_0.75_htseq.txt
+│   │   │   ├── RJ-04.markdup.sorted_1.0_htseq.txt
+│   │   │   ├── RJ_05.markdup.sorted_0.25_htseq.txt
+│   │   │   ├── RJ_05.markdup.sorted_0.5_htseq.txt
+│   │   │   ├── RJ_05.markdup.sorted_0.75_htseq.txt
+│   │   │   ├── RJ_05.markdup.sorted_1.0_htseq.txt
+│   │   │   ├── RJ_06.markdup.sorted_0.25_htseq.txt
+│   │   │   ├── RJ_06.markdup.sorted_0.5_htseq.txt
+│   │   │   ├── RJ_06.markdup.sorted_0.75_htseq.txt
+│   │   │   ├── RJ_06.markdup.sorted_1.0_htseq.txt
+│   │   │   ├── RJ_07.markdup.sorted_0.25_htseq.txt
+│   │   │   ├── RJ_07.markdup.sorted_0.5_htseq.txt
+│   │   │   ├── RJ_07.markdup.sorted_0.75_htseq.txt
+│   │   │   ├── RJ_07.markdup.sorted_1.0_htseq.txt
+│   │   │   ├── RJ_08.markdup.sorted_0.25_htseq.txt
+│   │   │   ├── RJ_08.markdup.sorted_0.5_htseq.txt
+│   │   │   ├── RJ_08.markdup.sorted_0.75_htseq.txt
+│   │   │   └── RJ_08.markdup.sorted_1.0_htseq.txt
+│   │   └── plots
+│   │       ├── detected_genes_data.csv
+│   │       ├── predicted_genes.csv
+│   │       └── seq_depth_titration_plot.png
+│   ├── run_nf.sh
+│   ├── titration.Rmd
+│   └── work
+│       ├── 02
+│       │   └── be91beafa9811bdee85e3b90d0eec4
+│       │       ├── RJ-02.markdup.sorted_0.5.bam
+│       │       ├── RJ-02.markdup.sorted_0.5.bam.bai
+│       │       └── RJ-02.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ-02.markdup.sorted.bam
+│       ├── 06
+│       │   └── c3d115e6fc6c80d9c00ec8cd459171
+│       │       ├── RJ-02.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/43/5ab2e43dada6c39485e5fabd2a8a14/RJ-02.markdup.sorted_0.75.bam
+│       │       ├── RJ-02.markdup.sorted_0.75_fc.txt
+│       │       └── RJ-02.markdup.sorted_0.75_fc.txt.summary
+│       ├── 08
+│       │   ├── 5170019e9f055ebc2760c238560c15
+│       │   │   ├── RJ-01.markdup.sorted_0.75.bam
+│       │   │   ├── RJ-01.markdup.sorted_0.75.bam.bai
+│       │   │   └── RJ-01.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ-01.markdup.sorted.bam
+│       │   └── 5e6c6a6a5b1b4a1b17f29ec7d53067
+│       │       ├── RJ_07.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/0f/5b8cc34a81c5c5aa6381dba0800cd5/RJ_07.markdup.sorted_0.5.bam
+│       │       └── RJ_07.markdup.sorted_0.5_htseq.txt
+│       ├── 0a
+│       │   └── 9a1a7505abf14efbc8a08e9df8fd52
+│       │       ├── RJ-04.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/9e/8c8bfea000fef8da47e2b0dfbe3951/RJ-04.markdup.sorted_0.75.bam
+│       │       ├── RJ-04.markdup.sorted_0.75_fc.txt
+│       │       └── RJ-04.markdup.sorted_0.75_fc.txt.summary
+│       ├── 0e
+│       │   ├── 055d6c738811a5ebd54ef0309519d5
+│       │   │   ├── RJ_07.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/70/ca6aef3c271117cadf079d453c8bc3/RJ_07.markdup.sorted_0.75.bam
+│       │   │   ├── RJ_07.markdup.sorted_0.75_fc.txt
+│       │   │   └── RJ_07.markdup.sorted_0.75_fc.txt.summary
+│       │   └── 098c9345104c9f730f71dcca0070bb
+│       │       ├── RJ_05.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/de/1d5cd6de74d80454b90c5b018143d3/RJ_05.markdup.sorted_1.0.bam
+│       │       ├── RJ_05.markdup.sorted_1.0_fc.txt
+│       │       └── RJ_05.markdup.sorted_1.0_fc.txt.summary
+│       ├── 0f
+│       │   └── 5b8cc34a81c5c5aa6381dba0800cd5
+│       │       ├── RJ_07.markdup.sorted_0.5.bam
+│       │       ├── RJ_07.markdup.sorted_0.5.bam.bai
+│       │       └── RJ_07.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_07.markdup.sorted.bam
+│       ├── 14
+│       │   ├── 11a6d441431c79c469fcdaa5a2764d
+│       │   │   ├── RJ_05.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/de/1d5cd6de74d80454b90c5b018143d3/RJ_05.markdup.sorted_1.0.bam
+│       │   │   └── RJ_05.markdup.sorted_1.0_htseq.txt
+│       │   ├── 69fce1ecd3be5908806088d0d0848c
+│       │   │   ├── RJ-02.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/02/be91beafa9811bdee85e3b90d0eec4/RJ-02.markdup.sorted_0.5.bam
+│       │   │   ├── RJ-02.markdup.sorted_0.5_fc.txt
+│       │   │   └── RJ-02.markdup.sorted_0.5_fc.txt.summary
+│       │   └── b5bd30ccad7df96d8ad0618e2963aa
+│       │       ├── RJ_07.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/0f/5b8cc34a81c5c5aa6381dba0800cd5/RJ_07.markdup.sorted_0.5.bam
+│       │       ├── RJ_07.markdup.sorted_0.5_fc.txt
+│       │       └── RJ_07.markdup.sorted_0.5_fc.txt.summary
+│       ├── 19
+│       │   └── bfa807d303faf00efc08b1f8843605
+│       │       ├── RJ_07.markdup.sorted_0.25.bam
+│       │       ├── RJ_07.markdup.sorted_0.25.bam.bai
+│       │       └── RJ_07.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_07.markdup.sorted.bam
+│       ├── 1d
+│       │   └── 170630d33a338ea65c6ee9e1e56333
+│       │       ├── RJ_05.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/46/beaa2b3f9869840f2a26fd0ecfba91/RJ_05.markdup.sorted_0.25.bam
+│       │       ├── RJ_05.markdup.sorted_0.25_fc.txt
+│       │       └── RJ_05.markdup.sorted_0.25_fc.txt.summary
+│       ├── 1e
+│       │   └── 7dc3b936cc9f4ada3410009d7121a5
+│       │       ├── RJ-04.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/a4/2a5f3c4c4e62fb20807f2e0757b2a7/RJ-04.markdup.sorted_1.0.bam
+│       │       └── RJ-04.markdup.sorted_1.0_htseq.txt
+│       ├── 1f
+│       │   └── 4cc4e040759d928975a96ab3a40dbd
+│       │       ├── RJ-04.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/59/950ab5bd425a645064b7a45953e9f9/RJ-04.markdup.sorted_0.5.bam
+│       │       ├── RJ-04.markdup.sorted_0.5_fc.txt
+│       │       └── RJ-04.markdup.sorted_0.5_fc.txt.summary
+│       ├── 21
+│       │   └── f1839418c1a731f552b483ed04c4d7
+│       │       ├── RJ-02.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/43/5ab2e43dada6c39485e5fabd2a8a14/RJ-02.markdup.sorted_0.75.bam
+│       │       ├── RJ-02.markdup.sorted_0.75_fc.txt
+│       │       └── RJ-02.markdup.sorted_0.75_fc.txt.summary
+│       ├── 25
+│       │   ├── 36aa31de8cabd4c6912a6ed10a1a54
+│       │   │   ├── RJ-01.markdup.sorted_0.25.bam
+│       │   │   ├── RJ-01.markdup.sorted_0.25.bam.bai
+│       │   │   └── RJ-01.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ-01.markdup.sorted.bam
+│       │   └── 9f3acfff63afda49d2d77b6e680899
+│       │       ├── RJ_06.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/c7/e1934062c0288296704386adfcfc4d/RJ_06.markdup.sorted_1.0.bam
+│       │       ├── RJ_06.markdup.sorted_1.0_fc.txt
+│       │       └── RJ_06.markdup.sorted_1.0_fc.txt.summary
+│       ├── 26
+│       │   └── e5d4345b57c70df7973ad9f3a65761
+│       │       ├── RJ-04.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/8c/45f2a83d3857faa894ee3522c42b44/RJ-04.markdup.sorted_0.25.bam
+│       │       └── RJ-04.markdup.sorted_0.25_htseq.txt
+│       ├── 27
+│       │   ├── 051606f1ecdd727185d88c437ffde3
+│       │   │   ├── RJ-01.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/08/5170019e9f055ebc2760c238560c15/RJ-01.markdup.sorted_0.75.bam
+│       │   │   ├── RJ-01.markdup.sorted_0.75_fc.txt
+│       │   │   └── RJ-01.markdup.sorted_0.75_fc.txt.summary
+│       │   └── 2a194af444a5fc6747c9df3dafd23b
+│       │       ├── RJ_05.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/92/2c9cf024bbab26e37785e341e7d65b/RJ_05.markdup.sorted_0.75.bam
+│       │       └── RJ_05.markdup.sorted_0.75_htseq.txt
+│       ├── 28
+│       │   └── c32335ffc4558a7698fdae262869a7
+│       │       ├── RJ_08.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/83/5a56e98199dfd039e3522e134060f4/RJ_08.markdup.sorted_0.5.bam
+│       │       ├── RJ_08.markdup.sorted_0.5_fc.txt
+│       │       └── RJ_08.markdup.sorted_0.5_fc.txt.summary
+│       ├── 2a
+│       │   └── df396252cd4adc5ca77c0af0a1e01c
+│       │       ├── RJ-04.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/9e/8c8bfea000fef8da47e2b0dfbe3951/RJ-04.markdup.sorted_0.75.bam
+│       │       ├── RJ-04.markdup.sorted_0.75_fc.txt
+│       │       └── RJ-04.markdup.sorted_0.75_fc.txt.summary
+│       ├── 2c
+│       │   └── c94db681be7c912614fbd6a82057d6
+│       │       ├── RJ_06.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/44/9a25d3b3ffd90b8f073b98f55c0e76/RJ_06.markdup.sorted_0.5.bam
+│       │       ├── RJ_06.markdup.sorted_0.5_fc.txt
+│       │       └── RJ_06.markdup.sorted_0.5_fc.txt.summary
+│       ├── 2e
+│       │   └── 05af6fb6be44d7b05f609d2b9c2ec0
+│       │       ├── RJ_06.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/44/9a25d3b3ffd90b8f073b98f55c0e76/RJ_06.markdup.sorted_0.5.bam
+│       │       └── RJ_06.markdup.sorted_0.5_htseq.txt
+│       ├── 30
+│       │   └── 90191a13a291bc087a1d6ee255b01b
+│       │       ├── RJ_08.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/d7/509277d0b5bbdb65a16ae696c6aae2/RJ_08.markdup.sorted_0.75.bam
+│       │       ├── RJ_08.markdup.sorted_0.75_fc.txt
+│       │       └── RJ_08.markdup.sorted_0.75_fc.txt.summary
+│       ├── 31
+│       │   └── c3eabe05f75d3d31db48df951c68f6
+│       │       ├── RJ-01.markdup.sorted_0.5.bam
+│       │       ├── RJ-01.markdup.sorted_0.5.bam.bai
+│       │       └── RJ-01.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ-01.markdup.sorted.bam
+│       ├── 32
+│       │   └── 8c4ae756d436f87f2ff9a533206d78
+│       │       ├── RJ-01.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/31/c3eabe05f75d3d31db48df951c68f6/RJ-01.markdup.sorted_0.5.bam
+│       │       ├── RJ-01.markdup.sorted_0.5_fc.txt
+│       │       └── RJ-01.markdup.sorted_0.5_fc.txt.summary
+│       ├── 33
+│       │   └── 797ab70e42ba0bd4874dfa9c9f5830
+│       │       ├── RJ_05.markdup.sorted_0.5.bam
+│       │       ├── RJ_05.markdup.sorted_0.5.bam.bai
+│       │       └── RJ_05.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_05.markdup.sorted.bam
+│       ├── 3a
+│       │   └── e36e9d35828bcd823d669cd03ae105
+│       │       ├── RJ-04.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/8c/45f2a83d3857faa894ee3522c42b44/RJ-04.markdup.sorted_0.25.bam
+│       │       ├── RJ-04.markdup.sorted_0.25_fc.txt
+│       │       └── RJ-04.markdup.sorted_0.25_fc.txt.summary
+│       ├── 3f
+│       │   └── 4f814491c5000998ebadd5ad5e735d
+│       │       ├── RJ-02.markdup.sorted_0.25.bam
+│       │       ├── RJ-02.markdup.sorted_0.25.bam.bai
+│       │       └── RJ-02.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ-02.markdup.sorted.bam
+│       ├── 43
+│       │   └── 5ab2e43dada6c39485e5fabd2a8a14
+│       │       ├── RJ-02.markdup.sorted_0.75.bam
+│       │       ├── RJ-02.markdup.sorted_0.75.bam.bai
+│       │       └── RJ-02.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ-02.markdup.sorted.bam
+│       ├── 44
+│       │   └── 9a25d3b3ffd90b8f073b98f55c0e76
+│       │       ├── RJ_06.markdup.sorted_0.5.bam
+│       │       ├── RJ_06.markdup.sorted_0.5.bam.bai
+│       │       └── RJ_06.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_06.markdup.sorted.bam
+│       ├── 46
+│       │   ├── 1ef9331c349a96012bce0209ab3c9c
+│       │   │   ├── RJ_06.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/44/9a25d3b3ffd90b8f073b98f55c0e76/RJ_06.markdup.sorted_0.5.bam
+│       │   │   ├── RJ_06.markdup.sorted_0.5_fc.txt
+│       │   │   └── RJ_06.markdup.sorted_0.5_fc.txt.summary
+│       │   └── beaa2b3f9869840f2a26fd0ecfba91
+│       │       ├── RJ_05.markdup.sorted_0.25.bam
+│       │       ├── RJ_05.markdup.sorted_0.25.bam.bai
+│       │       └── RJ_05.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_05.markdup.sorted.bam
+│       ├── 4b
+│       │   └── 71a434fe771dfc95ca32ff5e49bf24
+│       │       ├── RJ-01.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/88/db0096188c81cd8b6a0da81f6511b9/RJ-01.markdup.sorted_1.0.bam
+│       │       ├── RJ-01.markdup.sorted_1.0_fc.txt
+│       │       └── RJ-01.markdup.sorted_1.0_fc.txt.summary
+│       ├── 4c
+│       │   └── 4ef5e8ecb391357d89dca49deb549a
+│       │       ├── RJ_07.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/19/bfa807d303faf00efc08b1f8843605/RJ_07.markdup.sorted_0.25.bam
+│       │       ├── RJ_07.markdup.sorted_0.25_fc.txt
+│       │       └── RJ_07.markdup.sorted_0.25_fc.txt.summary
+│       ├── 50
+│       │   └── 747e2f4fe2bdd6229346d391068e02
+│       │       ├── RJ_07.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/0f/5b8cc34a81c5c5aa6381dba0800cd5/RJ_07.markdup.sorted_0.5.bam
+│       │       ├── RJ_07.markdup.sorted_0.5_fc.txt
+│       │       └── RJ_07.markdup.sorted_0.5_fc.txt.summary
+│       ├── 51
+│       │   └── d8d66c675cecc0df67006e671f3666
+│       │       ├── RJ_06.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/c4/a9980e07e69c84cdba3fe5c009790c/RJ_06.markdup.sorted_0.75.bam
+│       │       ├── RJ_06.markdup.sorted_0.75_fc.txt
+│       │       └── RJ_06.markdup.sorted_0.75_fc.txt.summary
+│       ├── 52
+│       │   └── 0ab523337cdfb3f9c2a6671549dd21
+│       │       ├── RJ_08.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/cd/88a5594c467ffb363c921086e80dab/RJ_08.markdup.sorted_1.0.bam
+│       │       ├── RJ_08.markdup.sorted_1.0_fc.txt
+│       │       └── RJ_08.markdup.sorted_1.0_fc.txt.summary
+│       ├── 55
+│       │   └── d7edc02a96ea654f54ced35400f27b
+│       │       ├── RJ_08.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/cd/bcc992b6d83c9830187c6df4358b04/RJ_08.markdup.sorted_0.25.bam
+│       │       └── RJ_08.markdup.sorted_0.25_htseq.txt
+│       ├── 59
+│       │   └── 950ab5bd425a645064b7a45953e9f9
+│       │       ├── RJ-04.markdup.sorted_0.5.bam
+│       │       ├── RJ-04.markdup.sorted_0.5.bam.bai
+│       │       └── RJ-04.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ-04.markdup.sorted.bam
+│       ├── 5a
+│       │   └── 70261875f39237d077d256c31616cf
+│       │       ├── RJ_08.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/d7/509277d0b5bbdb65a16ae696c6aae2/RJ_08.markdup.sorted_0.75.bam
+│       │       ├── RJ_08.markdup.sorted_0.75_fc.txt
+│       │       └── RJ_08.markdup.sorted_0.75_fc.txt.summary
+│       ├── 5d
+│       │   └── 4990bf8c43220457d2cf4203fe82f4
+│       │       ├── RJ_07.markdup.sorted_1.0.bam
+│       │       ├── RJ_07.markdup.sorted_1.0.bam.bai
+│       │       └── RJ_07.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_07.markdup.sorted.bam
+│       ├── 64
+│       │   └── d8b84593e39b3f9287cf3ef8529c74
+│       │       ├── RJ-02.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/3f/4f814491c5000998ebadd5ad5e735d/RJ-02.markdup.sorted_0.25.bam
+│       │       └── RJ-02.markdup.sorted_0.25_htseq.txt
+│       ├── 65
+│       │   └── 534f8b02627e2bd971b82813df48e6
+│       │       ├── RJ-01.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/08/5170019e9f055ebc2760c238560c15/RJ-01.markdup.sorted_0.75.bam
+│       │       ├── RJ-01.markdup.sorted_0.75_fc.txt
+│       │       └── RJ-01.markdup.sorted_0.75_fc.txt.summary
+│       ├── 66
+│       │   └── 27530db7d8457a17ca6a367c7b13b8
+│       │       ├── RJ-04.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/a4/2a5f3c4c4e62fb20807f2e0757b2a7/RJ-04.markdup.sorted_1.0.bam
+│       │       ├── RJ-04.markdup.sorted_1.0_fc.txt
+│       │       └── RJ-04.markdup.sorted_1.0_fc.txt.summary
+│       ├── 68
+│       │   └── ba9cd02e53287c1d50f601fe600aa4
+│       │       ├── RJ_05.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/33/797ab70e42ba0bd4874dfa9c9f5830/RJ_05.markdup.sorted_0.5.bam
+│       │       ├── RJ_05.markdup.sorted_0.5_fc.txt
+│       │       └── RJ_05.markdup.sorted_0.5_fc.txt.summary
+│       ├── 6b
+│       │   └── cba82d5ad00f80c8b8e39b6f25569d
+│       │       ├── RJ_07.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/5d/4990bf8c43220457d2cf4203fe82f4/RJ_07.markdup.sorted_1.0.bam
+│       │       ├── RJ_07.markdup.sorted_1.0_fc.txt
+│       │       └── RJ_07.markdup.sorted_1.0_fc.txt.summary
+│       ├── 6d
+│       │   └── 60e09f2073b871ad725c280ab66d71
+│       │       ├── RJ-01.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/88/db0096188c81cd8b6a0da81f6511b9/RJ-01.markdup.sorted_1.0.bam
+│       │       ├── RJ-01.markdup.sorted_1.0_fc.txt
+│       │       └── RJ-01.markdup.sorted_1.0_fc.txt.summary
+│       ├── 70
+│       │   └── ca6aef3c271117cadf079d453c8bc3
+│       │       ├── RJ_07.markdup.sorted_0.75.bam
+│       │       ├── RJ_07.markdup.sorted_0.75.bam.bai
+│       │       └── RJ_07.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_07.markdup.sorted.bam
+│       ├── 74
+│       │   └── 2fd4d6f576b3fff305fe8e3c4bb4ed
+│       │       ├── RJ_06.markdup.sorted_0.25.bam
+│       │       ├── RJ_06.markdup.sorted_0.25.bam.bai
+│       │       └── RJ_06.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_06.markdup.sorted.bam
+│       ├── 75
+│       │   └── 403226f8edb183290943a46bdbe054
+│       │       ├── RJ_06.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/74/2fd4d6f576b3fff305fe8e3c4bb4ed/RJ_06.markdup.sorted_0.25.bam
+│       │       └── RJ_06.markdup.sorted_0.25_htseq.txt
+│       ├── 77
+│       │   └── 7a96dc90e454e5052580e54e396c8a
+│       │       ├── RJ_07.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/70/ca6aef3c271117cadf079d453c8bc3/RJ_07.markdup.sorted_0.75.bam
+│       │       └── RJ_07.markdup.sorted_0.75_htseq.txt
+│       ├── 78
+│       │   ├── 58dc32707d9c8b735687048ee81139
+│       │   │   ├── RJ-01.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/31/c3eabe05f75d3d31db48df951c68f6/RJ-01.markdup.sorted_0.5.bam
+│       │   │   └── RJ-01.markdup.sorted_0.5_htseq.txt
+│       │   └── 9788a35530dfde3e712675ac1efa89
+│       │       ├── RJ-04.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/59/950ab5bd425a645064b7a45953e9f9/RJ-04.markdup.sorted_0.5.bam
+│       │       └── RJ-04.markdup.sorted_0.5_htseq.txt
+│       ├── 7b
+│       │   └── 779fbf9f494398c777a19dc12102ac
+│       │       ├── RJ_07.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/5d/4990bf8c43220457d2cf4203fe82f4/RJ_07.markdup.sorted_1.0.bam
+│       │       ├── RJ_07.markdup.sorted_1.0_fc.txt
+│       │       └── RJ_07.markdup.sorted_1.0_fc.txt.summary
+│       ├── 83
+│       │   ├── 5a56e98199dfd039e3522e134060f4
+│       │   │   ├── RJ_08.markdup.sorted_0.5.bam
+│       │   │   ├── RJ_08.markdup.sorted_0.5.bam.bai
+│       │   │   └── RJ_08.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_08.markdup.sorted.bam
+│       │   ├── 667644260c4e467d7909d9e1a05d24
+│       │   │   ├── RJ_08.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/d7/509277d0b5bbdb65a16ae696c6aae2/RJ_08.markdup.sorted_0.75.bam
+│       │   │   └── RJ_08.markdup.sorted_0.75_htseq.txt
+│       │   └── eb9f9c5dcfe88bfff030c935e6ea78
+│       │       ├── RJ_05.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/92/2c9cf024bbab26e37785e341e7d65b/RJ_05.markdup.sorted_0.75.bam
+│       │       ├── RJ_05.markdup.sorted_0.75_fc.txt
+│       │       └── RJ_05.markdup.sorted_0.75_fc.txt.summary
+│       ├── 84
+│       │   └── 3a1a204755cb2c4196817530905008
+│       │       ├── RJ_05.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/92/2c9cf024bbab26e37785e341e7d65b/RJ_05.markdup.sorted_0.75.bam
+│       │       ├── RJ_05.markdup.sorted_0.75_fc.txt
+│       │       └── RJ_05.markdup.sorted_0.75_fc.txt.summary
+│       ├── 88
+│       │   └── db0096188c81cd8b6a0da81f6511b9
+│       │       ├── RJ-01.markdup.sorted_1.0.bam
+│       │       ├── RJ-01.markdup.sorted_1.0.bam.bai
+│       │       └── RJ-01.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ-01.markdup.sorted.bam
+│       ├── 8c
+│       │   └── 45f2a83d3857faa894ee3522c42b44
+│       │       ├── RJ-04.markdup.sorted_0.25.bam
+│       │       ├── RJ-04.markdup.sorted_0.25.bam.bai
+│       │       └── RJ-04.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ-04.markdup.sorted.bam
+│       ├── 8d
+│       │   └── ad03d6a9f5d4e83985057b5429befb
+│       │       ├── RJ-01.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/88/db0096188c81cd8b6a0da81f6511b9/RJ-01.markdup.sorted_1.0.bam
+│       │       └── RJ-01.markdup.sorted_1.0_htseq.txt
+│       ├── 8f
+│       │   └── 0d1eedc94e1c2729d68b9b9a612fa5
+│       │       ├── RJ_08.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/83/5a56e98199dfd039e3522e134060f4/RJ_08.markdup.sorted_0.5.bam
+│       │       ├── RJ_08.markdup.sorted_0.5_fc.txt
+│       │       └── RJ_08.markdup.sorted_0.5_fc.txt.summary
+│       ├── 91
+│       │   └── 74e3222d5d61ae2b61b634ccc8092b
+│       │       ├── RJ_05.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/de/1d5cd6de74d80454b90c5b018143d3/RJ_05.markdup.sorted_1.0.bam
+│       │       ├── RJ_05.markdup.sorted_1.0_fc.txt
+│       │       └── RJ_05.markdup.sorted_1.0_fc.txt.summary
+│       ├── 92
+│       │   └── 2c9cf024bbab26e37785e341e7d65b
+│       │       ├── RJ_05.markdup.sorted_0.75.bam
+│       │       ├── RJ_05.markdup.sorted_0.75.bam.bai
+│       │       └── RJ_05.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_05.markdup.sorted.bam
+│       ├── 96
+│       │   └── 4a31228f93117a372f4de2661228ff
+│       │       ├── RJ_06.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/74/2fd4d6f576b3fff305fe8e3c4bb4ed/RJ_06.markdup.sorted_0.25.bam
+│       │       ├── RJ_06.markdup.sorted_0.25_fc.txt
+│       │       └── RJ_06.markdup.sorted_0.25_fc.txt.summary
+│       ├── 97
+│       │   └── fb60c0c5beb4580d7a22937fa84a2d
+│       │       ├── RJ-01.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/25/36aa31de8cabd4c6912a6ed10a1a54/RJ-01.markdup.sorted_0.25.bam
+│       │       ├── RJ-01.markdup.sorted_0.25_fc.txt
+│       │       └── RJ-01.markdup.sorted_0.25_fc.txt.summary
+│       ├── 98
+│       │   └── 648269970147e33873c71adf36eb59
+│       │       ├── RJ-01.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/31/c3eabe05f75d3d31db48df951c68f6/RJ-01.markdup.sorted_0.5.bam
+│       │       ├── RJ-01.markdup.sorted_0.5_fc.txt
+│       │       └── RJ-01.markdup.sorted_0.5_fc.txt.summary
+│       ├── 9a
+│       │   └── 56b7a23f23ea8d661ab62d6085c698
+│       │       ├── RJ-02.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/3f/4f814491c5000998ebadd5ad5e735d/RJ-02.markdup.sorted_0.25.bam
+│       │       ├── RJ-02.markdup.sorted_0.25_fc.txt
+│       │       └── RJ-02.markdup.sorted_0.25_fc.txt.summary
+│       ├── 9e
+│       │   └── 8c8bfea000fef8da47e2b0dfbe3951
+│       │       ├── RJ-04.markdup.sorted_0.75.bam
+│       │       ├── RJ-04.markdup.sorted_0.75.bam.bai
+│       │       └── RJ-04.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ-04.markdup.sorted.bam
+│       ├── a0
+│       │   └── d9abcb16baee057b1d4a754b6f1488
+│       │       ├── RJ_07.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/70/ca6aef3c271117cadf079d453c8bc3/RJ_07.markdup.sorted_0.75.bam
+│       │       ├── RJ_07.markdup.sorted_0.75_fc.txt
+│       │       └── RJ_07.markdup.sorted_0.75_fc.txt.summary
+│       ├── a3
+│       │   └── 01820a27cb252ee86997ae7465a840
+│       │       ├── RJ-02.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/3f/4f814491c5000998ebadd5ad5e735d/RJ-02.markdup.sorted_0.25.bam
+│       │       ├── RJ-02.markdup.sorted_0.25_fc.txt
+│       │       └── RJ-02.markdup.sorted_0.25_fc.txt.summary
+│       ├── a4
+│       │   └── 2a5f3c4c4e62fb20807f2e0757b2a7
+│       │       ├── RJ-04.markdup.sorted_1.0.bam
+│       │       ├── RJ-04.markdup.sorted_1.0.bam.bai
+│       │       └── RJ-04.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ-04.markdup.sorted.bam
+│       ├── a8
+│       │   └── 7addd31cb6c4c3ecac2ded86cbaee1
+│       │       ├── RJ-02.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/02/be91beafa9811bdee85e3b90d0eec4/RJ-02.markdup.sorted_0.5.bam
+│       │       ├── RJ-02.markdup.sorted_0.5_fc.txt
+│       │       └── RJ-02.markdup.sorted_0.5_fc.txt.summary
+│       ├── ae
+│       │   └── 94c5460253b4aa58a7565bb5ed9bd1
+│       │       ├── RJ_05.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/46/beaa2b3f9869840f2a26fd0ecfba91/RJ_05.markdup.sorted_0.25.bam
+│       │       └── RJ_05.markdup.sorted_0.25_htseq.txt
+│       ├── b2
+│       │   ├── 0f9ff33a7a01ad4d4528fd09af6383
+│       │   │   ├── RJ-04.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/59/950ab5bd425a645064b7a45953e9f9/RJ-04.markdup.sorted_0.5.bam
+│       │   │   ├── RJ-04.markdup.sorted_0.5_fc.txt
+│       │   │   └── RJ-04.markdup.sorted_0.5_fc.txt.summary
+│       │   ├── 15e1781ee48536ae2c5196f649d963
+│       │   │   ├── RJ-02.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/02/be91beafa9811bdee85e3b90d0eec4/RJ-02.markdup.sorted_0.5.bam
+│       │   │   └── RJ-02.markdup.sorted_0.5_htseq.txt
+│       │   └── ce1ab24171a0767066913bd797ee6a
+│       │       ├── RJ-04.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/a4/2a5f3c4c4e62fb20807f2e0757b2a7/RJ-04.markdup.sorted_1.0.bam
+│       │       ├── RJ-04.markdup.sorted_1.0_fc.txt
+│       │       └── RJ-04.markdup.sorted_1.0_fc.txt.summary
+│       ├── b7
+│       │   └── ad6906cc4003cb764974a3bc37ab9e
+│       │       ├── RJ_08.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/cd/bcc992b6d83c9830187c6df4358b04/RJ_08.markdup.sorted_0.25.bam
+│       │       ├── RJ_08.markdup.sorted_0.25_fc.txt
+│       │       └── RJ_08.markdup.sorted_0.25_fc.txt.summary
+│       ├── bb
+│       │   └── a05f37bbe6660dcd6934d166ab5a74
+│       │       ├── RJ_06.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/c4/a9980e07e69c84cdba3fe5c009790c/RJ_06.markdup.sorted_0.75.bam
+│       │       ├── RJ_06.markdup.sorted_0.75_fc.txt
+│       │       └── RJ_06.markdup.sorted_0.75_fc.txt.summary
+│       ├── be
+│       │   ├── deed393639af9bfce5352dde883538
+│       │   │   ├── RJ_05.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/33/797ab70e42ba0bd4874dfa9c9f5830/RJ_05.markdup.sorted_0.5.bam
+│       │   │   └── RJ_05.markdup.sorted_0.5_htseq.txt
+│       │   └── ea0d5bb0dba093533618aef1d2c6c9
+│       │       ├── RJ_07.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/5d/4990bf8c43220457d2cf4203fe82f4/RJ_07.markdup.sorted_1.0.bam
+│       │       └── RJ_07.markdup.sorted_1.0_htseq.txt
+│       ├── bf
+│       │   └── 11a46196b72928668c07db6d0ea4f1
+│       │       ├── RJ_08.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/cd/bcc992b6d83c9830187c6df4358b04/RJ_08.markdup.sorted_0.25.bam
+│       │       ├── RJ_08.markdup.sorted_0.25_fc.txt
+│       │       └── RJ_08.markdup.sorted_0.25_fc.txt.summary
+│       ├── c0
+│       │   └── 24159c2764915f549ee37911988f01
+│       │       ├── RJ_06.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/74/2fd4d6f576b3fff305fe8e3c4bb4ed/RJ_06.markdup.sorted_0.25.bam
+│       │       ├── RJ_06.markdup.sorted_0.25_fc.txt
+│       │       └── RJ_06.markdup.sorted_0.25_fc.txt.summary
+│       ├── c1
+│       │   └── b43b9cd454af38ec0612442553c2bb
+│       │       ├── RJ_08.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/cd/88a5594c467ffb363c921086e80dab/RJ_08.markdup.sorted_1.0.bam
+│       │       ├── RJ_08.markdup.sorted_1.0_fc.txt
+│       │       └── RJ_08.markdup.sorted_1.0_fc.txt.summary
+│       ├── c4
+│       │   └── a9980e07e69c84cdba3fe5c009790c
+│       │       ├── RJ_06.markdup.sorted_0.75.bam
+│       │       ├── RJ_06.markdup.sorted_0.75.bam.bai
+│       │       └── RJ_06.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_06.markdup.sorted.bam
+│       ├── c7
+│       │   └── e1934062c0288296704386adfcfc4d
+│       │       ├── RJ_06.markdup.sorted_1.0.bam
+│       │       ├── RJ_06.markdup.sorted_1.0.bam.bai
+│       │       └── RJ_06.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_06.markdup.sorted.bam
+│       ├── c9
+│       │   ├── 0e453d4c2309a4d4fef5e18cb18d7b
+│       │   │   ├── RJ_06.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/c7/e1934062c0288296704386adfcfc4d/RJ_06.markdup.sorted_1.0.bam
+│       │   │   └── RJ_06.markdup.sorted_1.0_htseq.txt
+│       │   └── 5495a8d9a98664a0340b4d8f86bc31
+│       │       ├── RJ-04.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/8c/45f2a83d3857faa894ee3522c42b44/RJ-04.markdup.sorted_0.25.bam
+│       │       ├── RJ-04.markdup.sorted_0.25_fc.txt
+│       │       └── RJ-04.markdup.sorted_0.25_fc.txt.summary
+│       ├── cb
+│       │   └── adc02a4ec9686483811ed8043294fe
+│       │       ├── RJ-01.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/25/36aa31de8cabd4c6912a6ed10a1a54/RJ-01.markdup.sorted_0.25.bam
+│       │       └── RJ-01.markdup.sorted_0.25_htseq.txt
+│       ├── cd
+│       │   ├── 88a5594c467ffb363c921086e80dab
+│       │   │   ├── RJ_08.markdup.sorted_1.0.bam
+│       │   │   ├── RJ_08.markdup.sorted_1.0.bam.bai
+│       │   │   └── RJ_08.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_08.markdup.sorted.bam
+│       │   └── bcc992b6d83c9830187c6df4358b04
+│       │       ├── RJ_08.markdup.sorted_0.25.bam
+│       │       ├── RJ_08.markdup.sorted_0.25.bam.bai
+│       │       └── RJ_08.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_08.markdup.sorted.bam
+│       ├── ce
+│       │   ├── 19556f513ad94ac1b950a0c887e124
+│       │   │   ├── RJ_08.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/cd/88a5594c467ffb363c921086e80dab/RJ_08.markdup.sorted_1.0.bam
+│       │   │   └── RJ_08.markdup.sorted_1.0_htseq.txt
+│       │   └── 7590e453338d02cd05dc5511d72d82
+│       │       ├── RJ-02.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/f1/2f4b258b6347dd61499e7be9c83a44/RJ-02.markdup.sorted_1.0.bam
+│       │       ├── RJ-02.markdup.sorted_1.0_fc.txt
+│       │       └── RJ-02.markdup.sorted_1.0_fc.txt.summary
+│       ├── d0
+│       │   └── 34a16d1c4902eef162fb389c7931df
+│       │       ├── RJ_06.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/c7/e1934062c0288296704386adfcfc4d/RJ_06.markdup.sorted_1.0.bam
+│       │       ├── RJ_06.markdup.sorted_1.0_fc.txt
+│       │       └── RJ_06.markdup.sorted_1.0_fc.txt.summary
+│       ├── d2
+│       │   └── 5ea0d369e8a56ee9f30282139838e8
+│       │       ├── RJ-02.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/f1/2f4b258b6347dd61499e7be9c83a44/RJ-02.markdup.sorted_1.0.bam
+│       │       └── RJ-02.markdup.sorted_1.0_htseq.txt
+│       ├── d6
+│       │   └── faf55ad0ceb1aea0edb30e4191100c
+│       │       ├── RJ-04.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/9e/8c8bfea000fef8da47e2b0dfbe3951/RJ-04.markdup.sorted_0.75.bam
+│       │       └── RJ-04.markdup.sorted_0.75_htseq.txt
+│       ├── d7
+│       │   ├── 509277d0b5bbdb65a16ae696c6aae2
+│       │   │   ├── RJ_08.markdup.sorted_0.75.bam
+│       │   │   ├── RJ_08.markdup.sorted_0.75.bam.bai
+│       │   │   └── RJ_08.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_08.markdup.sorted.bam
+│       │   └── e349df08202f3306247e635625edde
+│       │       ├── RJ_07.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/19/bfa807d303faf00efc08b1f8843605/RJ_07.markdup.sorted_0.25.bam
+│       │       ├── RJ_07.markdup.sorted_0.25_fc.txt
+│       │       └── RJ_07.markdup.sorted_0.25_fc.txt.summary
+│       ├── de
+│       │   └── 1d5cd6de74d80454b90c5b018143d3
+│       │       ├── RJ_05.markdup.sorted_1.0.bam
+│       │       ├── RJ_05.markdup.sorted_1.0.bam.bai
+│       │       └── RJ_05.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ_05.markdup.sorted.bam
+│       ├── e1
+│       │   ├── 565618e58c4cc8ec4c6019b5f02c0f
+│       │   │   ├── RJ_06.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/c4/a9980e07e69c84cdba3fe5c009790c/RJ_06.markdup.sorted_0.75.bam
+│       │   │   └── RJ_06.markdup.sorted_0.75_htseq.txt
+│       │   └── 568e098e420311914f7b9ad8e4615b
+│       │       ├── RJ-01.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/08/5170019e9f055ebc2760c238560c15/RJ-01.markdup.sorted_0.75.bam
+│       │       └── RJ-01.markdup.sorted_0.75_htseq.txt
+│       ├── e2
+│       │   └── ce34620917758b043dab4a8505029d
+│       │       ├── RJ_05.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/33/797ab70e42ba0bd4874dfa9c9f5830/RJ_05.markdup.sorted_0.5.bam
+│       │       ├── RJ_05.markdup.sorted_0.5_fc.txt
+│       │       └── RJ_05.markdup.sorted_0.5_fc.txt.summary
+│       ├── e5
+│       │   └── edfa53a372c6864c222259e394758f
+│       │       ├── RJ_07.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/19/bfa807d303faf00efc08b1f8843605/RJ_07.markdup.sorted_0.25.bam
+│       │       └── RJ_07.markdup.sorted_0.25_htseq.txt
+│       ├── e7
+│       │   └── f5289494d630c07a49738898747650
+│       │       ├── RJ-02.markdup.sorted_1.0.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/f1/2f4b258b6347dd61499e7be9c83a44/RJ-02.markdup.sorted_1.0.bam
+│       │       ├── RJ-02.markdup.sorted_1.0_fc.txt
+│       │       └── RJ-02.markdup.sorted_1.0_fc.txt.summary
+│       ├── f1
+│       │   ├── 2f4b258b6347dd61499e7be9c83a44
+│       │   │   ├── RJ-02.markdup.sorted_1.0.bam
+│       │   │   ├── RJ-02.markdup.sorted_1.0.bam.bai
+│       │   │   └── RJ-02.markdup.sorted.bam -> /mnt/disk01/results/seRNA/stool_renji/results/star_salmon/RJ-02.markdup.sorted.bam
+│       │   └── 8b111c34109640abd7c64e2fb31131
+│       │       ├── RJ_05.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/46/beaa2b3f9869840f2a26fd0ecfba91/RJ_05.markdup.sorted_0.25.bam
+│       │       ├── RJ_05.markdup.sorted_0.25_fc.txt
+│       │       └── RJ_05.markdup.sorted_0.25_fc.txt.summary
+│       ├── f4
+│       │   └── f2dfc4b64f32179a3ead2772fca1d3
+│       │       ├── RJ-01.markdup.sorted_0.25.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/25/36aa31de8cabd4c6912a6ed10a1a54/RJ-01.markdup.sorted_0.25.bam
+│       │       ├── RJ-01.markdup.sorted_0.25_fc.txt
+│       │       └── RJ-01.markdup.sorted_0.25_fc.txt.summary
+│       ├── f5
+│       │   └── 5e357bf032e96d7914afe862fe871e
+│       │       ├── RJ-02.markdup.sorted_0.75.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/43/5ab2e43dada6c39485e5fabd2a8a14/RJ-02.markdup.sorted_0.75.bam
+│       │       └── RJ-02.markdup.sorted_0.75_htseq.txt
+│       └── fa
+│           └── ec6f33506bfca6e8b1c35b9bbff81c
+│               ├── RJ_08.markdup.sorted_0.5.bam -> /mnt/disk02/projects/ibd_renji/nf_test/work/83/5a56e98199dfd039e3522e134060f4/RJ_08.markdup.sorted_0.5.bam
+│               └── RJ_08.markdup.sorted_0.5_htseq.txt
+├── nohup.log
+├── preseq
+│   ├── plot_preseq.ipynb
+│   └── RJ-01_estimates.txt
+├── run_htseq.sh
+└── sample_info
+    └── bam_list.csv
+
+216 directories, 447 files

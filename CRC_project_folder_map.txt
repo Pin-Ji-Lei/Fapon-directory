@@ -254,3 +254,223 @@ Path to the directory: /home/leipinji/results/CRC_project
         └── Tumor_tissue_vs_Healthy_adj_Sig_DEGs.csv
 
 47 directories, 204 files
+
+
+######
+Path to the directory: /mnt/disk02/projects/crc_v2/DEGs
+######
+
+├── DEG_htseq_v1
+│   ├── CRC_AA_NEG_DEGs.csv
+│   ├── CRC_DEG_v1.Rmd
+│   ├── CRC_vs_NEG_Sig_DEG_Heatmap.png
+│   ├── CRC_vs_NEG_Sig_DEGs.csv
+│   ├── PCA_colored_by_original_groups.png
+│   └── PCA_colored_by_pooled_groups.png
+├── DEG_htseq_v10
+│   ├── APL_vs_NEG_DEGs.csv
+│   ├── APL_vs_NEG_DEG_VolcanoPlot.png
+│   ├── APL_vs_NEG_Sig_DEGs_AUC.csv
+│   ├── APL_vs_NEG_Sig_DEGs.csv
+│   ├── cpm.csv
+│   ├── CRC2_biomarker_v10.html
+│   ├── CRC2_biomarker_v10.Rmd
+│   ├── crc_qc_pass.csv
+│   ├── CRC_vs_APL_DEGs.csv
+│   ├── CRC_vs_APL_DEG_VolcanoPlot.png
+│   ├── CRC_vs_APL_Sig_DEGs_AUC.csv
+│   ├── CRC_vs_APL_Sig_DEGs.csv
+│   ├── CRC_vs_NEG_DEGs.csv
+│   ├── CRC_vs_NEG_DEG_VolcanoPlot.png
+│   ├── CRC_vs_NEG_Sig_DEGs_AUC.csv
+│   ├── CRC_vs_NEG_Sig_DEGs.csv
+│   ├── htseqCount_matrix_MapQ30.csv
+│   ├── metaData.csv
+│   ├── PAC_by_top100_gene.png
+│   ├── PAC_by_top200_gene.png
+│   ├── Performance_selected_DEGs_in_APL.html
+│   ├── Performance_selected_DEGs_in_APL.Rmd
+│   ├── Performance_selected_DEGs_in_CRC.html
+│   └── Performance_selected_DEGs_in_CRC.Rmd
+├── DEG_htseq_v2
+│   ├── APL_vs_NEG_DEGs.csv
+│   ├── APL_vs_NEG_DEG_VolcanoPlot.png
+│   ├── APL_vs_NEG_Sig_DEGs.csv
+│   ├── CRC_DEG_v2.Rmd
+│   ├── CRC_vs_APL_DEGs.csv
+│   ├── CRC_vs_APL_DEG_VolcanoPlot.png
+│   ├── CRC_vs_APL_Sig_DEGs.csv
+│   ├── CRC_vs_NEG_DEGs.csv
+│   ├── CRC_vs_NEG_DEG_VolcanoPlot.png
+│   ├── CRC_vs_NEG_Sig_DEGs.csv
+│   ├── metaData.csv
+│   ├── PCA_colored_by_original_groups.png
+│   └── PCA_colored_by_Stage_groups.png
+├── DEG_htseq_v3
+│   ├── APL_vs_NEG_DEGs.csv
+│   ├── APL_vs_NEG_DEG_VolcanoPlot.png
+│   ├── APL_vs_NEG_Sig_DEGs.csv
+│   ├── CRC_DEG_v3.Rmd
+│   ├── CRC_vs_APL_DEGs.csv
+│   ├── CRC_vs_APL_DEG_VolcanoPlot.png
+│   ├── CRC_vs_APL_Sig_DEGs.csv
+│   ├── CRC_vs_NEG_DEGs.csv
+│   ├── CRC_vs_NEG_DEG_VolcanoPlot.png
+│   ├── CRC_vs_NEG_Sig_DEGs.csv
+│   ├── PCA_colored_by_original_groups.png
+│   └── PCA_colored_by_Stage_groups.png
+├── DEG_htseq_v4
+│   ├── CRC_DEG_v4.Rmd
+│   ├── Dedup_APL_vs_NEG_DEGs.csv
+│   ├── Dedup_APL_vs_NEG_DEG_VolcanoPlot.png
+│   ├── Dedup_APL_vs_NEG_Sig_DEGs.csv
+│   ├── Dedup_CRC_vs_APL_DEGs.csv
+│   ├── Dedup_CRC_vs_APL_DEG_VolcanoPlot.png
+│   ├── Dedup_CRC_vs_APL_Sig_DEGs.csv
+│   ├── Dedup_CRC_vs_NEG_DEGs.csv
+│   ├── Dedup_CRC_vs_NEG_DEG_VolcanoPlot.png
+│   ├── Dedup_CRC_vs_NEG_Sig_DEGs.csv
+│   ├── Dedup_PCA_colored_by_original_groups.png
+│   └── Dedup_PCA_colored_by_Stage_groups.png
+├── DEG_htseq_v5
+│   ├── APL_vs_NEG_DEGs.csv
+│   ├── APL_vs_NEG_DEG_VolcanoPlot.png
+│   ├── APL_vs_NEG_Sig_DEGs.csv
+│   ├── cpm.csv
+│   ├── CRC_DEG_v5.Rmd
+│   ├── CRC_vs_APL_DEGs.csv
+│   ├── CRC_vs_APL_DEG_VolcanoPlot.png
+│   ├── CRC_vs_APL_Sig_DEGs.csv
+│   ├── CRC_vs_NEG_DEGs.csv
+│   ├── CRC_vs_NEG_DEG_VolcanoPlot.png
+│   ├── CRC_vs_NEG_Sig_DEGs.csv
+│   ├── metaData.csv
+│   ├── PCA_colored_by_original_groups.png
+│   └── PCA_colored_by_Stage_groups.png
+├── DEG_htseq_v6
+│   ├── APL_vs_NEG_DEGs.csv
+│   ├── APL_vs_NEG_DEGs_top10.csv
+│   ├── APL_vs_NEG_DEGs_top10_violinPlots.png
+│   ├── APL_vs_NEG_DEG_VolcanoPlot.png
+│   ├── APL_vs_NEG_Sig_DEGs.csv
+│   ├── auc
+│   │   └── auc.csv
+│   ├── biomarkers
+│   │   ├── biomarker_G6_boxPlots.png
+│   │   ├── biomarker_G6.csv
+│   │   ├── biomarker_PWY_LH_15_boxPlots.png
+│   │   └── biomarker_PWY_LH_15.csv
+│   ├── Correlation.Rmd
+│   ├── cpm.csv
+│   ├── cpm_trans.csv
+│   ├── CRC_vs_APL_DEGs.csv
+│   ├── CRC_vs_APL_DEG_VolcanoPlot.png
+│   ├── CRC_vs_APL_Sig_DEGs.csv
+│   ├── CRC_vs_APL_Sig_DEGs_top7.csv
+│   ├── CRC_vs_APL_Sig_DEGs_top7_violinPlots.png
+│   ├── CRC_vs_NEG_DEGs.csv
+│   ├── CRC_vs_NEG_DEG_VolcanoPlot.png
+│   ├── CRC_vs_NEG_Sig_DEGs.csv
+│   ├── CRC_vs_NEG_Sig_DEGs_top20.csv
+│   ├── CRC_vs_NEG_Sig_DEGs_top20_violinPlots.png
+│   ├── metaData.csv
+│   ├── PCA.png
+│   ├── PCC
+│   │   └── CRC_vs_NEG_top20_DEGs_PCC.png
+│   └── scatterplot
+│       ├── HBB_vs_ACTB.png
+│       ├── HBB_vs_ADM.png
+│       ├── HBB_vs_CEBPD.png
+│       ├── HBB_vs_CLEC2B.png
+│       ├── HBB_vs_COTL1.png
+│       ├── HBB_vs_CXCL1.png
+│       ├── HBB_vs_CXCL8.png
+│       ├── HBB_vs_CYTIP.png
+│       ├── HBB_vs_FOS.png
+│       ├── HBB_vs_GADD45B.png
+│       ├── HBB_vs_HBA1.png
+│       ├── HBB_vs_HBA2.png
+│       ├── HBB_vs_HSPA1A.png
+│       ├── HBB_vs_IFITM1.png
+│       ├── HBB_vs_IL1R2.png
+│       ├── HBB_vs_JCHAIN.png
+│       ├── HBB_vs_RGS2.png
+│       ├── HBB_vs_S100A11.png
+│       ├── HBB_vs_S100A4.png
+│       ├── HBB_vs_SAT1.png
+│       ├── HBB_vs_TIMP1.png
+│       └── HBB_vs_VIM.png
+├── DEG_htseq_v7
+│   ├── APL_vs_NEG_DEGs.csv
+│   ├── APL_vs_NEG_DEG_VolcanoPlot.png
+│   ├── APL_vs_NEG_Sig_DEGs.csv
+│   ├── cpm.csv
+│   ├── CRC_DEG_v7.Rmd
+│   ├── CRC_vs_APL_DEGs.csv
+│   ├── CRC_vs_APL_DEG_VolcanoPlot.png
+│   ├── CRC_vs_APL_Sig_DEGs.csv
+│   ├── CRC_vs_NEG_DEGs.csv
+│   ├── CRC_vs_NEG_DEG_VolcanoPlot.png
+│   ├── CRC_vs_NEG_Sig_DEGs.csv
+│   ├── htseqCount_matrix_20251125.csv
+│   ├── metaData.csv
+│   ├── passed_QC.csv
+│   ├── PCA_plot1.png
+│   └── PCA_plot2.png
+├── DEG_htseq_v8
+│   ├── APL_vs_NEG_DEGs.csv
+│   ├── APL_vs_NEG_DEG_VolcanoPlot.png
+│   ├── APL_vs_NEG_Sig_DEGs_AUC.csv
+│   ├── APL_vs_NEG_Sig_DEGs.csv
+│   ├── APL_vs_NEG_top9_genes_AUC.png
+│   ├── cpm_training.csv
+│   ├── CRC2_biomarker_v8.Rmd
+│   ├── crc_qc_pass.csv
+│   ├── CRC_vs_APL_DEGs.csv
+│   ├── CRC_vs_APL_DEG_VolcanoPlot.png
+│   ├── CRC_vs_APL_Sig_DEGs_AUC.csv
+│   ├── CRC_vs_APL_Sig_DEGs.csv
+│   ├── CRC_vs_NEG_DEGs.csv
+│   ├── CRC_vs_NEG_DEG_VolcanoPlot.png
+│   ├── CRC_vs_NEG_Sig_DEGs_AUC.csv
+│   ├── CRC_vs_NEG_Sig_DEGs.csv
+│   ├── CRC_vs_NEG_top50_genes_AUC.png
+│   ├── htseqCount_matrix_joined.csv
+│   ├── metaData.csv
+│   ├── metaData_testing.csv
+│   ├── metaData_training.csv
+│   ├── PCA_training.png
+│   ├── testing_htseqcount.csv
+│   └── training_htseqcount.csv
+└── DEG_htseq_v9
+    ├── APL_vs_NEG_DEGs.csv
+    ├── APL_vs_NEG_DEG_VolcanoPlot.png
+    ├── APL_vs_NEG_Sig_DEGs_AUC.csv
+    ├── APL_vs_NEG_Sig_DEGs.csv
+    ├── APL_vs_NEG_top10_AUC_DEGs_PCC.png
+    ├── cpm.csv
+    ├── CRC2_biomarker_v9.html
+    ├── CRC2_biomarker_v9.Rmd
+    ├── crc_qc_pass.csv
+    ├── CRC_vs_APL_DEGs.csv
+    ├── CRC_vs_APL_DEG_VolcanoPlot.png
+    ├── CRC_vs_APL_Sig_DEGs_AUC.csv
+    ├── CRC_vs_APL_Sig_DEGs.csv
+    ├── CRC_vs_NEG_DEGs.csv
+    ├── CRC_vs_NEG_DEG_VolcanoPlot.png
+    ├── CRC_vs_NEG_Sig_DEGs_AUC.csv
+    ├── CRC_vs_NEG_Sig_DEGs.csv
+    ├── htseqCount_matrix_joined.csv
+    ├── metaData.csv
+    ├── PAC_by_top100_gene.png
+    ├── PAC_by_top200_gene.png
+    ├── Performance_v1.Rmd
+    ├── Performance_v2.html
+    ├── Performance_v2.Rmd
+    ├── Performance_v3.Rmd
+    ├── Performance_v4_selected_DEGs_in_APL.html
+    ├── Performance_v4_selected_DEGs_in_APL.Rmd
+    ├── Performance_v5_selected_DEGs_in_CRC.html
+    └── Performance_v5_selected_DEGs_in_CRC.Rmd
+
+14 directories, 198 files

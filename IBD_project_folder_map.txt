@@ -71,3 +71,42 @@ Path to the directory: /home/leipinji/results/IBD_project
     └── combined_tpm.tsv
 
 9 directories, 59 files
+
+######
+Path to the directory: /mnt/disk02/projects/ibd_cro
+######
+├── htseqCount
+│   ├── CRO02_1017_p3v2_5min_htseqCount.tsv
+│   ├── CRO02_1017_p3vb_5min_htseqCount.tsv
+│   ├── CRO02_1037_10dnase_5min_htseqCount.tsv
+│   ├── CRO02_1037_p3v2_10min_htseqCount.tsv
+│   ├── CRO02_1037_p3v2_5min_htseqCount.tsv
+│   ├── CRO02_1037_p3vb_5min_htseqCount.tsv
+│   ├── CRO02_1045_p3v2_10min_htseqCount.tsv
+│   ├── CRO02_1045_p3v2_5min_htseqCount.tsv
+│   ├── CRO02_1045_p3vb_5min_htseqCount.tsv
+│   ├── CRO02_1071_Binding_htseqCount.tsv
+│   ├── CRO02_1071_DNase_5min_htseqCount.tsv
+│   ├── CRO02_1071_fp_htseqCount.tsv
+│   ├── CRO02_1071_P3V2_htseqCount.tsv
+│   ├── CRO02_1077_DNase_5min_htseqCount.tsv
+│   ├── CRO02_1106_p3v2_5min_htseqCount.tsv
+│   ├── CRO02_1106_p3vb_5min_htseqCount.tsv
+│   ├── CRO02_1117_CD1_htseqCount.tsv
+│   ├── CRO02_1117_CD2_htseqCount.tsv
+│   ├── CRO02_1117_HJ1_htseqCount.tsv
+│   ├── CRO02_1117_HJ2_htseqCount.tsv
+│   ├── CRO02_1233_CD1_htseqCount.tsv
+│   ├── CRO02_1233_CD2_htseqCount.tsv
+│   ├── CRO02_1233_HJ1_htseqCount.tsv
+│   ├── CRO02_1233_HJ2_htseqCount.tsv
+│   ├── CRO02_870_Binding_htseqCount.tsv
+│   ├── CRO02_870_DNase_5min_htseqCount.tsv
+│   └── CRO02_900_DNase_5min_htseqCount.tsv
+├── ibd_cro_htseq.csv
+├── nohup_output.log
+├── run_htseq.sh
+└── sample_info
+    └── bam_list.csv
+
+2 directories, 31 files
