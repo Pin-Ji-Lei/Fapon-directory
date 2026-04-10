@@ -1,0 +1,102 @@
+######
+Path to the directory: /home/leipinji/results/IBD_SHSMU
+######
+├── codes
+│   └── functions.R
+├── data
+│   ├── clinical_info
+│   │   ├── IBD_Clinical_Info_20260123.csv
+│   │   ├── IBD_Clinical_info_20260309_clean.csv
+│   │   ├── IBD_Clinical_info_20260309.xlsx
+│   │   ├── IBD_Clinical_info_20260311_clean.csv
+│   │   └── IBD_Clinical_info_20260311.xlsx
+│   └── meta_data
+│       ├── IBD_samplesheet_20260123.csv
+│       └── passed_QC_SW_metaData.csv
+├── IBD_SHSMU_folder_map.txt
+├── notes
+│   ├── legacy_analysis_files
+│   │   └── figure-gfm
+│   │       ├── barplot-1.png
+│   │       ├── DEG_IBD_vs_nonIBD-1.png
+│   │       ├── DEG_IBD_vs_nonIBD-2.png
+│   │       ├── gene_exp_boxplot-1.png
+│   │       ├── IBD_vs_colitis-1.png
+│   │       ├── IBD_vs_colitis-2.png
+│   │       ├── IBD_vs_colitis-3.png
+│   │       ├── IBD_vs_colitis-4.png
+│   │       ├── IBD_vs_colitis-5.png
+│   │       ├── mild_vs_moderate-1.png
+│   │       ├── PCA_by_SampleType_and_Group-1.png
+│   │       ├── PCA_by_SampleType_and_Group-2.png
+│   │       ├── PCA_by_SampleType_and_Label-1.png
+│   │       ├── PCA_by_SampleType_and_Symptoms-1.png
+│   │       ├── PCA_by_SampleType_and_Symptoms-2.png
+│   │       ├── severity_plot-1.png
+│   │       ├── stacked_barplot-1.png
+│   │       ├── UpsetPlot_after_QC-1.png
+│   │       ├── UpsetPlot_after_QC-2.png
+│   │       ├── UpsetPlot_after_QC-3.png
+│   │       ├── UpsetPlot_after_QC-4.png
+│   │       ├── UpsetPlot_before_QC-1.png
+│   │       └── UpsetPlot_before_QC-2.png
+│   ├── legacy_analysis.md
+│   ├── legacy_analysis.Rmd
+│   ├── sample_info.Rmd
+│   ├── Samples_need_attention.nb.html
+│   ├── Samples_need_attention.Rmd
+│   ├── Tissue_sample_QC_files
+│   │   └── figure-gfm
+│   │       ├── qc_tissue-1.png
+│   │       ├── qc_tissue-2.png
+│   │       └── qc_tissue-3.png
+│   ├── Tissue_sample_QC.md
+│   └── Tissue_sample_QC.Rmd
+├── README.md
+└── results
+    ├── DEG_ActIBD_vs_colitis
+    │   ├── colitis_vs_ActIBD_DEGs_GO_BP.png
+    │   ├── colitis_vs_ActIBD_DEGs_VolcanoPlot.png
+    │   ├── cpm.csv
+    │   ├── IBD_vs_colitis_DEGs.csv
+    │   ├── IBD_vs_colitis_Sig_DEGs.csv
+    │   └── Stool_Wash_DEGs_GSEA_PID.png
+    ├── DEG_IBD_vs_nonIBD_stoolWash
+    │   ├── cpm.csv
+    │   ├── IBD_vs_nonIBD_DEGs.csv
+    │   ├── IBD_vs_nonIBD_Sig_DEGs.csv
+    │   ├── Stool_Wash_DEGs_GO_BP.png
+    │   └── StoolWash_DEGs_VolcanoPlot.png
+    ├── DEG_IBD_vs_nonIBD_tissue
+    │   ├── cpm.csv
+    │   ├── IBD_vs_nonIBD_DEGs.csv
+    │   ├── IBD_vs_nonIBD_Sig_DEGs.csv
+    │   ├── Tissue_DEGs_GO_BP.png
+    │   └── Tissue_DEGs_VolcanoPlot.png
+    ├── DEG_SW_IBD_Mild_vs_Mod
+    │   ├── cpm.csv
+    │   ├── IBD_Mild_vs_Moderate_DEGs_VolcanoPlot.png
+    │   ├── moderate_vs_mild_DEGs.csv
+    │   └── moderate_vs_mild_Sig_DEGs.csv
+    ├── meta_data_before_qc_filtering.csv
+    ├── meta_data_tissue.csv
+    ├── pca
+    │   ├── pca_plot_group_by_SampleType_and_Group.png
+    │   ├── pca_plot_group_by_SampleType_and_Symptoms_CD_vs_nonIBD.png
+    │   ├── pca_plot_group_by_SampleType_and_Symptoms_UC_vs_nonIBD.png
+    │   ├── SW_IBD_mild_vs_moderate_pca_plot.png
+    │   ├── SW_pca_plot_group_by_SampleType_and_Label.png
+    │   └── SW_pca_plot_group_by_SampleType_and_Symptoms.png
+    └── qc_results
+        ├── failed_QC_libraries.csv
+        ├── passed_QC_libraries.csv
+        ├── qualified_library_counts_grouped_by_diagnosis.png
+        ├── qualified_library_counts_grouped_by_sample_type.png
+        ├── qualified_SW_library_counts_grouped_by_Symptoms.png
+        ├── upset_plot_Label_after_QC.png
+        ├── upset_plot_SampleType_after_QC.png
+        ├── upset_plot_SampleType_before_QC.png
+        ├── upset_plot_Symptoms_after_QC.png
+        └── upset_plot_Symptoms_before_QC.png
+
+16 directories, 81 files

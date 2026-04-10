@@ -1,0 +1,44 @@
+######
+Path to the directory: /home/leipinji/results/protocol_optimization
+######
+├── Beads_Conc
+│   ├── qc_stat.csv
+│   ├── QC_summary_Intron_rate_order_by_Sample.png
+│   ├── QC_summary.ipynb
+│   ├── QC_summary_order_by_Sample.png
+│   ├── QC_summary.png
+│   └── QC_summary_v2.png
+├── Binding_buffer
+│   ├── Binding_buffer_testing_samples.xlsx
+│   ├── htseqCount_mx.csv
+│   ├── RNASeq_dist_corr.html
+│   └── RNASeq_dist_corr.Rmd
+├── DNase
+│   ├── qc_stat_combine.csv
+│   ├── QC_summary
+│   │   ├── CDS_Exon_rate.png
+│   │   ├── Intergenic_rate.png
+│   │   ├── Intron_rate.png
+│   │   ├── Mapping_rate.png
+│   │   ├── X3.UTR_Exon_rate.png
+│   │   └── X5.UTR_Exon_rate.png
+│   ├── RNASeq_QC_Summary.html
+│   ├── RNASeq_QC_Summary.Rmd
+│   └── stool_qc_stat.png
+├── protocol_opt_folder_map.txt
+└── QC_threshold
+    ├── QC_BFx_code_files
+    │   └── figure-gfm
+    │       ├── SHAP_plot-1.png
+    │       ├── SHAP_plot-2.png
+    │       ├── SHAP_plot-3.png
+    │       ├── SHAP_plot-4.png
+    │       ├── SHAP_plot-5.png
+    │       ├── SHAP_plot-6.png
+    │       ├── SHAP_plot-7.png
+    │       └── SHAP_plot-8.png
+    ├── QC_BFx_code.md
+    ├── QC_BFx_code.Rmd
+    └── Stool_RNASeq_v1.0_QC_matrix_20260225.xlsx
+
+7 directories, 32 files

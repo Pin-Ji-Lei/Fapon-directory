@@ -1,0 +1,201 @@
+######
+Path to the directory: /home/leipinji/results/IBD_renji
+######
+├── codes
+│   └── functions.R
+├── data
+│   ├── batch2_qc_stat_renji_v1.0.csv
+│   ├── ibd_renji_htseq.csv
+│   ├── merged_counts_featureCounts_batch1.tsv
+│   ├── merged_counts_featureCounts_batch2.tsv
+│   ├── qc_stat_renji_batch2_merged.csv
+│   ├── qc_stat_renji_v1.0.csv
+│   ├── RJ-original-info.xlsx
+│   └── RJ-Sample-and-Lib-info-EN.xlsx
+├── IBD_renji_folder_map.txt
+├── notes
+│   ├── qc
+│   │   ├── boxplot.png
+│   │   ├── CDS_Exon_rate.png
+│   │   ├── CDS_Exon_tag_counts.png
+│   │   ├── Duplicate_rate_of_mapped_reads.png
+│   │   ├── Duplicate_rate_of_total_reads.png
+│   │   ├── failed_QC.csv
+│   │   ├── Intergenic_rate.png
+│   │   ├── Intron_rate.png
+│   │   ├── Mapping_rate.png
+│   │   ├── passed_QC.csv
+│   │   ├── X3.UTR_Exon_rate.png
+│   │   └── X5.UTR_Exon_rate.png
+│   ├── qc.sh
+│   ├── renji_batch1_analysis1.Rmd
+│   ├── renji_batch1_analysis2_files
+│   │   └── figure-gfm
+│   │       ├── after_QC-1.png
+│   │       ├── CD_DEGs-1.png
+│   │       ├── CD_DEGs-2.png
+│   │       ├── num_of_genes-1.png
+│   │       ├── PCA-1.png
+│   │       ├── plot_CPM-1.png
+│   │       ├── UC_CDI-vs-CD_IBD-1.png
+│   │       ├── UC_CDI-vs-CD_IBD-2.png
+│   │       ├── UC_DEGs-1.png
+│   │       └── UC_DEGs-2.png
+│   ├── renji_batch1_analysis2.md
+│   ├── renji_batch1_analysis2.Rmd
+│   ├── renji_batch1_and_Fapon_compare.Rmd
+│   ├── renji_batch2_analysis1_files
+│   │   └── figure-gfm
+│   │       ├── after_QC-1.png
+│   │       ├── CD_DEGs-1.png
+│   │       ├── CD_DEGs-2.png
+│   │       ├── num_of_genes-1.png
+│   │       ├── PCA-1.png
+│   │       ├── PCA-2.png
+│   │       ├── plot_CPM-1.png
+│   │       ├── UC_CDI-vs-CD_IBD-1.png
+│   │       ├── UC_CDI-vs-CD_IBD-2.png
+│   │       ├── UC_DEGs-1.png
+│   │       └── UC_DEGs-2.png
+│   ├── renji_batch2_analysis1.md
+│   ├── renji_batch2_analysis1.Rmd
+│   ├── renji_batch2_analysis2_files
+│   │   └── figure-gfm
+│   │       ├── after_QC-1.png
+│   │       ├── CD_DEGs-1.png
+│   │       ├── CD_DEGs-2.png
+│   │       ├── CD_DEGs-3.png
+│   │       ├── num_of_genes-1.png
+│   │       ├── PCA-1.png
+│   │       ├── PCA-2.png
+│   │       ├── PCA-3.png
+│   │       ├── plot_CPM-1.png
+│   │       ├── UC_CDI-vs-CD_IBD-1.png
+│   │       ├── UC_CDI-vs-CD_IBD-2.png
+│   │       ├── UC_DEGs-1.png
+│   │       ├── UC_DEGs-2.png
+│   │       └── UC_DEGs-3.png
+│   ├── renji_batch2_analysis2.md
+│   ├── renji_batch2_analysis2.Rmd
+│   ├── renji_batch2_and_Fapon_compare_files
+│   │   └── figure-gfm
+│   │       ├── exclude_FP_IBD-1.png
+│   │       ├── num_of_genes-1.png
+│   │       ├── num_of_genes-2.png
+│   │       ├── PCA-1.png
+│   │       ├── PCA-2.png
+│   │       └── renji_and_NEG_gene_dist-1.png
+│   ├── renji_batch2_and_Fapon_compare.md
+│   ├── renji_batch2_and_Fapon_compare.Rmd
+│   └── RNASeq_QC_Summary_Plot_v2.R
+├── ref
+│   ├── numts_pseudogene.csv
+│   ├── ribosome_proteins.csv
+│   └── ribosome_RNAs.csv
+└── results
+    ├── batch1
+    │   ├── CD_DEGs
+    │   │   ├── CDI_vs_IBD_DEGs.csv
+    │   │   ├── CDI_vs_IBD_Sig_DEGs.csv
+    │   │   ├── CD_Pt_CDI_vs_nonCDI_GOBP.png
+    │   │   ├── CD_Pt_CDI_vs_nonCDI_GSEA.png
+    │   │   ├── CD_Pt_CDI_vs_nonCDI_volcano.png
+    │   │   ├── cpm.csv
+    │   │   └── GSEA_output_CD_Pt_CDI_vs_nonCDI.csv
+    │   ├── rj_metaData.csv
+    │   ├── UC_CDI-vs-CD_IBD_DEGs
+    │   │   ├── CD_IBD_vs_UC_CDI_DEGs.csv
+    │   │   ├── CD_IBD_vs_UC_CDI_Sig_DEGs.csv
+    │   │   ├── cpm.csv
+    │   │   ├── UC_CDI-vs-CD_IBD_DEGs_GOBP.png
+    │   │   ├── UC_CDI-vs-CD_IBD_DEGs_GSEA.png
+    │   │   └── UC_CDI-vs-CD_IBD_DEGs_volcano.png
+    │   └── UC_DEGs
+    │       ├── CDI_vs_IBD_DEGs.csv
+    │       ├── CDI_vs_IBD_Sig_DEGs.csv
+    │       ├── cpm.csv
+    │       ├── GSEA_output_UC_Pt_CDI_vs_nonCDI.csv
+    │       ├── UC_Pt_CDI_vs_nonCDI_GOBP.png
+    │       ├── UC_Pt_CDI_vs_nonCDI_GSEA.png
+    │       └── UC_Pt_CDI_vs_nonCDI_volcano.png
+    ├── batch2
+    │   ├── CD_DEGs_batch2
+    │   │   ├── CDI_vs_IBD_DEGs.csv
+    │   │   ├── CDI_vs_IBD_Sig_DEGs.csv
+    │   │   ├── CD_Pt_CDI_vs_nonCDI_GSEA.png
+    │   │   ├── CD_Pt_CDI_vs_nonCDI_volcano.png
+    │   │   ├── cpm.csv
+    │   │   └── GSEA_output_CD_Pt_CDI_vs_nonCDI.csv
+    │   ├── CD_DEGs_batch2_a2
+    │   │   ├── CDI_vs_IBD_DEGs.csv
+    │   │   ├── CDI_vs_IBD_Sig_DEGs.csv
+    │   │   ├── CD_Pt_CDI_vs_nonCDI_GSEA.png
+    │   │   ├── CD_Pt_CDI_vs_nonCDI_volcano.png
+    │   │   ├── cpm.csv
+    │   │   └── GSEA_output_CD_Pt_CDI_vs_nonCDI.csv
+    │   ├── CDI-vs-IBD_DEGs_batch2_a2
+    │   │   ├── CDI_vs_IBD_DEGs.csv
+    │   │   ├── CDI-vs-IBD_DEGs_GSEA.png
+    │   │   ├── CDI-vs-IBD_DEGs_volcano.png
+    │   │   ├── CDI_vs_IBD_Sig_DEGs.csv
+    │   │   ├── cpm.csv
+    │   │   └── GSEA_output_all_Pt_CDI_vs_IBD.csv
+    │   ├── rj_metaData_batch2_analysis2.csv
+    │   ├── rj_metaData_batch2.csv
+    │   ├── UC_CDI-vs-CD_IBD_DEGs_batch2
+    │   │   ├── CD_IBD_vs_UC_CDI_DEGs.csv
+    │   │   ├── CD_IBD_vs_UC_CDI_Sig_DEGs.csv
+    │   │   ├── cpm.csv
+    │   │   ├── UC_CDI-vs-CD_IBD_DEGs_GSEA.png
+    │   │   └── UC_CDI-vs-CD_IBD_DEGs_volcano.png
+    │   ├── UC_CDI-vs-CD_IBD_DEGs_batch2_a2
+    │   │   ├── CD_IBD_vs_UC_CDI_DEGs.csv
+    │   │   ├── CD_IBD_vs_UC_CDI_Sig_DEGs.csv
+    │   │   ├── cpm.csv
+    │   │   ├── UC_CDI-vs-CD_IBD_DEGs_GOBP.png
+    │   │   ├── UC_CDI-vs-CD_IBD_DEGs_GSEA.png
+    │   │   └── UC_CDI-vs-CD_IBD_DEGs_volcano.png
+    │   ├── UC_DEGs_batch2
+    │   │   ├── CDI_vs_IBD_DEGs.csv
+    │   │   ├── CDI_vs_IBD_Sig_DEGs.csv
+    │   │   ├── cpm.csv
+    │   │   ├── GSEA_output_UC_Pt_CDI_vs_nonCDI.csv
+    │   │   ├── UC_Pt_CDI_vs_nonCDI_GOBP.png
+    │   │   ├── UC_Pt_CDI_vs_nonCDI_GSEA.png
+    │   │   └── UC_Pt_CDI_vs_nonCDI_volcano.png
+    │   └── UC_DEGs_batch2_a2
+    │       ├── CDI_vs_IBD_DEGs.csv
+    │       ├── CDI_vs_IBD_Sig_DEGs.csv
+    │       ├── cpm.csv
+    │       ├── GSEA_output_UC_Pt_CDI_vs_nonCDI.csv
+    │       ├── UC_Pt_CDI_vs_nonCDI_GOBP.png
+    │       ├── UC_Pt_CDI_vs_nonCDI_GSEA.png
+    │       └── UC_Pt_CDI_vs_nonCDI_volcano.png
+    ├── pca
+    │   ├── batch2_a2_PCA_color_by_Labels.png
+    │   ├── batch2_a2_PCA_color_by_Labels_with_SampleID.png
+    │   ├── batch2_a2_PCA_color_by_Subtype_and_Labels.png
+    │   ├── batch2_PCA_color_by_Labels.png
+    │   ├── batch2_PCA_color_by_Subtype_and_Labels.png
+    │   ├── PCA_color_by_Subtype_and_Labels.png
+    │   ├── PCA_Fapon_and_Renji_batch2.png
+    │   ├── PCA_Fapon_and_Renji_clean_batch2.png
+    │   ├── PCA_Fapon_and_Renji_clean.png
+    │   └── PCA_Fapon_and_Renji.png
+    ├── qc
+    │   ├── boxplot.png
+    │   ├── CDS_Exon_rate.png
+    │   ├── CDS_Exon_tag_counts.png
+    │   ├── Duplicate_rate_of_mapped_reads.png
+    │   ├── Duplicate_rate_of_total_reads.png
+    │   ├── failed_QC.csv
+    │   ├── Intergenic_rate.png
+    │   ├── Intron_rate.png
+    │   ├── Mapping_rate.png
+    │   ├── passed_QC.csv
+    │   ├── X3.UTR_Exon_rate.png
+    │   └── X5.UTR_Exon_rate.png
+    ├── QC_summary_detected_genes_b2a2.png
+    └── QC_summary_detected_genes.png
+
+28 directories, 168 files

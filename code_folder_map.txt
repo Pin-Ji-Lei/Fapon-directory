@@ -1,0 +1,141 @@
+###### 
+Path to the directory: /home/leipinji/code
+######
+├── archive  # Old versions of scripts for reference
+│   ├── RNASeq_QC_Summary_Plot_v0.R  # Initial version of RNA-Seq quality control plotting script
+│   ├── RNASeq_QC_Summary_Plot_v1.R  # Updated version of RNA-Seq QC plotting script
+│   ├── run_htseq_count_v1.R  # First version of script to run HTSeq count tool
+│   └── run_htseq_count_v2.R  # Second version of HTSeq count runner
+├── auc_calculator.py  # Python script to compute Area Under Curve metrics
+├── bedTogtf.R  # R script to convert BED format to GTF format
+├── biomarker_corrPlot.R  # R script to plot biomarker correlation
+├── DEG_CRC_analysis.R  # Differential expression analysis for Colorectal Cancer
+├── DEG_CRC_analysis_v2.R  # Updated differential expression analysis for CRC
+├── edgeR_dist_heatmap.R  # R script to create heatmaps using edgeR distance measures
+├── extract_intron_gtf.sh  # Shell script to extract intron features from GTF files
+├── feature_selection  # Directory for feature selection tools
+│   ├── feature_selection.py  # Python module for selecting important features
+│   ├── input_demo.csv  # Example input data for feature selection
+│   ├── output_demo.csv  # Example output from feature selection
+│   └── run.sh  # Shell script to execute feature selection pipeline
+├── htseq_matrix_join.R  # R script to merge HTSeq count matrices
+├── parse_bam_file.R  # R script to parse BAM alignment files
+├── plot_titration.R  # R script to plot titration experiment results
+├── POC1_code_review  # Directory for POC1 study code review materials
+│   ├── archive  # Archived files from POC1 analysis
+│   │   ├── all_Analysis_one_notebook.ipynb  # Jupyter notebook containing complete POC1 analysis
+│   │   ├── Data  # Directory containing POC1 study data files
+│   │   │   ├── cleaned_up_gene_screen_data_POC1.tsv  # Cleaned gene screening data for POC1
+│   │   │   ├── Code_corresponding_to_the_gene-20240227.tsv  # Gene code mapping table
+│   │   │   ├── POC-01-003_Clinical_Data_Formated_and_reviewed_2024-SEP-16_Disqualified_samples_list.csv  # Clinical data with disqualified samples
+│   │   │   ├── POC3_all_Biomarkers.csv  # Biomarker data for POC3 cohort
+│   │   │   └── POC3_sample_info.csv  # Sample information for POC3 cohort
+│   │   ├── Fig4_geneSelection.ipynb  # Notebook for gene selection visualization (Figure 4)
+│   │   ├── Fig5_POC1andPOC3_boxplots.ipynb  # Notebook for boxplot comparisons between POC1 and POC3
+│   │   ├── Fig6_ROCcurves.ipynb  # Notebook for ROC curve generation (Figure 6)
+│   │   ├── Figures2and3.ipynb  # Notebook for generating Figures 2 and 3
+│   │   ├── functionDef  # Directory containing function definitions
+│   │   │   ├── functionDef_2ndManuscript.ipynb  # Notebook with functions for second manuscript
+│   │   │   └── functionDef_2ndManuscript.R  # R script with functions for second manuscript
+│   │   ├── Graphs  # Directory for graphical outputs
+│   │   │   └── Supplemental_Fig1.png  # Supplemental figure image
+│   │   ├── loren_functions.R  # R functions contributed by Loren
+│   │   ├── Results  # Directory for analysis results
+│   │   │   ├── featureSelection.csv  # Results from feature selection analysis
+│   │   │   ├── normalize_POC1.csv  # Normalized data for POC1 cohort
+│   │   │   ├── normalize_POC3.csv  # Normalized data for POC3 cohort
+│   │   │   ├── suppl_Table1.csv  # Supplemental table 1 data
+│   │   │   ├── suppl_Table2.csv  # Supplemental table 2 data
+│   │   │   └── suppl_Table3.csv  # Supplemental table 3 data
+│   │   ├── sup_fig1and2.ipynb  # Notebook for supplemental figures 1 and 2
+│   │   ├── sup_tables2and3_PerformanceMetrics_Cohort1and2.ipynb  # Notebook for supplemental tables with performance metrics
+│   │   ├── table1andtable2.ipynb  # Notebook for generating tables 1 and 2
+│   │   └── table3andTable4_gene_combination_FIT_results.ipynb  # Notebook for gene combination FIT results tables
+│   ├── code_review_PL  # Code review materials by PL
+│   │   ├── Code_review.ipynb  # Main code review notebook
+│   │   ├── Code_review_notes_PL.nb.html  # HTML export of code review notes
+│   │   ├── Code_review_notes_PL.Rmd  # R Markdown file for code review notes
+│   │   ├── data.RData  # R data file containing analysis datasets
+│   │   ├── Fig2and3.html  # HTML export of Figures 2 and 3
+│   │   ├── Fig2and3.Rmd  # R Markdown for generating Figures 2 and 3
+│   │   ├── Fig4.Rmd  # R Markdown for generating Figure 4
+│   │   ├── performancePOC1.csv  # Performance metrics for POC1 analysis
+│   │   ├── POC1_code_review_PL.html  # HTML export of POC1 code review
+│   │   ├── POC1_code_review_PL.Rmd  # R Markdown for POC1 code review
+│   │   ├── ROC.Rmd  # R Markdown for ROC curve analysis
+│   │   └── Ryann_Loren_Diff_FC.Rmd  # R Markdown comparing Ryann and Loren fold change calculations
+│   ├── functions.py  # Python functions for POC1 analysis
+│   ├── functions_v2.py  # Updated version of Python functions
+│   ├── POC1_paper_analysis.ipynb  # Jupyter notebook for POC1 paper analysis
+│   ├── POC1_paper_analysis_v2.ipynb  # Updated version of POC1 paper analysis notebook
+│   ├── __pycache__  # Python bytecode cache directory
+│   │   ├── functions.cpython-312.pyc  # Python 3.12 bytecode for functions module
+│   │   ├── functions.cpython-314.pyc  # Python 3.14 bytecode for functions module
+│   │   └── functions_v2.cpython-314.pyc  # Python 3.14 bytecode for functions_v2 module
+│   ├── results  # Directory for analysis results
+│   │   ├── clean_data  # Cleaned data files
+│   │   │   ├── POC1_clean_data.csv  # Cleaned POC1 cohort data
+│   │   │   ├── POC1_fold_change.csv  # Fold change data for POC1 cohort
+│   │   │   ├── POC3_clean_data.csv  # Cleaned POC3 cohort data
+│   │   │   └── POC3_fold_change.csv  # Fold change data for POC3 cohort
+│   │   ├── figure  # Directory for figure outputs
+│   │   │   ├── figure2.png  # Figure 2 image
+│   │   │   ├── figure4.png  # Figure 4 image
+│   │   │   ├── figure5A.png  # Figure 5A image
+│   │   │   ├── figure5B.png  # Figure 5B image
+│   │   │   └── figure6.png  # Figure 6 image
+│   │   ├── performance  # Directory for performance metrics
+│   │   │   ├── aa_panel_auc.csv  # AUC values for AA (advanced adenoma) panel
+│   │   │   ├── all_genes_93sens.csv  # All genes achieving 93% sensitivity
+│   │   │   ├── all_genes_auc.csv  # AUC values for all genes
+│   │   │   ├── crc_panel_auc.csv  # AUC values for CRC panel
+│   │   │   ├── top20_repeated_93sens_ci_aa.csv  # Top 20 genes with 93% sensitivity confidence intervals for AA
+│   │   │   ├── top20_repeated_93sens_ci_crc.csv  # Top 20 genes with 93% sensitivity confidence intervals for CRC
+│   │   │   ├── top20_repeated_auc_ci_aa.csv  # Top 20 genes AUC confidence intervals for AA
+│   │   │   └── top20_repeated_auc_ci_crc.csv  # Top 20 genes AUC confidence intervals for CRC
+│   │   └── table  # Directory for table outputs
+│   │       ├── table1.csv  # Table 1 data
+│   │       ├── table2.csv  # Table 2 data
+│   │       ├── table3.csv  # Table 3 data
+│   │       └── table4.csv  # Table 4 data
+│   └── Results_PL  # Results directory for PL's analysis
+│       ├── allGenesCombined_matrix_nrow54000.csv  # Combined matrix of all genes with 54000 rows
+│       ├── featureSelection.csv  # Feature selection results
+│       ├── Loren_paired_AUC.csv  # AUC results from Loren's paired analysis
+│       ├── Loren_paired_AUC_v2.csv  # Updated AUC results from Loren's paired analysis
+│       ├── Ryann_mutual_genes_auc_2.csv  # Second version of Ryann's mutual genes AUC
+│       ├── Ryann_mutual_genes_auc.csv  # Ryann's mutual genes AUC results
+│       ├── Ryann_mutual_genes_auc_from_Loren_FC.csv  # Ryann's mutual genes AUC derived from Loren's fold change
+│       └── Ryann_POC1_fc_top20_genes.csv  # Ryann's top 20 genes fold change for POC1
+├── project_map.txt  # This file: directory structure map with annotations
+├── qc_table_join.R  # R script to join quality control tables
+├── RNASeq_dist_corr.Rmd  # R Markdown for RNA-Seq distance correlation analysis
+├── RNASeq_dup_rate_per_gene_Plot.R  # R script to plot duplication rate per gene
+├── RNASeq_dup_rate_per_gene.R  # R script to calculate duplication rate per gene
+├── RNASeq_dup_rate_per_tx.R  # R script to calculate duplication rate per transcript
+├── RNASeq_QC_Summary_Plot_v2.R  # Version 2 of RNA-Seq quality control summary plotting
+├── run_all_combinations_AUC.R  # R script to run all biomarker combinations for AUC calculation
+├── run_htseq_count_v3.R  # Third version of HTSeq count runner
+├── run_htseq_count_v4.R  # Fourth version of HTSeq count runner
+├── Sample_size_for_clinical_study.html  # HTML export of sample size calculation for clinical study
+├── Sample_size_for_clinical_study.Rmd  # R Markdown for sample size calculation in clinical studies
+├── stool_RNAseq_summary.ipynb  # Jupyter notebook summarizing stool RNA-Seq analysis
+├── utility.R  # R utility functions for data loading and processing
+└── violinPlot.R  # R script to create violin plots for gene expression
+
+16 directories, 105 files
+
+
+###### 
+Path to the directory: /home/leipinji/git_work/Jiyin_scripts # Pinji's github code folder for `Jiyin_scripts` repository
+######
+
+
+###### 
+Path to the directory: /home/leipinji/reference # Human genome GTF reference
+######
+
+
+
+
+

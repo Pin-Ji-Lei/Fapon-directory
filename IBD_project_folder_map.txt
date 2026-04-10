@@ -1,0 +1,73 @@
+######
+Path to the directory: /home/leipinji/results/IBD_project
+######
+├── codes
+│   ├── analysis_LY.Rmd
+│   ├── Annotation.ipynb
+│   ├── archive
+│   │   └── stool_rnaseq_DGE_analysis.ipynb
+│   ├── legacy_analysis.Rmd
+│   ├── sample_info.Rmd
+│   ├── stool_RNAseq_summary.ipynb
+│   ├── stool_RNAseq_summary_PLei.Rmd
+│   └── stool_RNAseq_summary.Rmd
+├── functions
+│   └── wrangler.R
+├── IBD_SW_version1_folder_map.txt
+├── output
+│   └── IBD_DEG_v1
+│       ├── CRC_control_PCA_plot.png
+│       ├── CRC_tissue_vs_stool_DE_gene_plot.png
+│       ├── CRC_vs_NEG_sig_DEG_GO_BP_plot.png
+│       ├── CRC_vs_NEG_volcano_plot.png
+│       ├── CRC_vs_UC_stool_DE_gene_comparison.png
+│       ├── gene_list_CRC_DE_gene_in_stool_not_in_tissue.csv
+│       ├── gene_list_CRC_DE_gene_in_stool_not_in_tissue_GO_BP_plot.png
+│       ├── gene_list_DE_in_stool_CRC_not_in_stool_UC.csv
+│       ├── gene_list_DE_in_stool_CRC_not_in_stool_UC_GO_BP_plot.png
+│       ├── gene_list_DE_in_stool_UC_not_in_stool_CRC.csv
+│       ├── gene_list_DE_in_stool_UC_not_in_stool_CRC_GO_BP_plot.png
+│       ├── stool_RNAseq_CRC_DE_result.csv
+│       ├── stool_RNAseq_CRC_Sig_DE_result.csv
+│       ├── stool_water_RNAseq_UC_DE_result.csv
+│       ├── stool_water_RNAseq_UC_Sig_DE_result.csv
+│       ├── UC_control_PCA_plot.png
+│       ├── UC_vs_HC_sig_DEG_GO_BP_plot.png
+│       └── UC_vs_HC_volcano_plot.png
+├── QC_summary
+│   ├── qc_stat_20260120
+│   │   ├── boxplot.png
+│   │   ├── CDS_Exon_rate.png
+│   │   ├── CDS_Exon_tag_counts.png
+│   │   ├── Duplicate_rate_of_mapped_reads.png
+│   │   ├── Duplicate_rate_of_total_reads.png
+│   │   ├── failed_QC.csv
+│   │   ├── Intergenic_rate.png
+│   │   ├── Intron_rate.png
+│   │   ├── Mapping_rate.png
+│   │   ├── passed_QC.csv
+│   │   ├── X3.UTR_Exon_rate.png
+│   │   └── X5.UTR_Exon_rate.png
+│   ├── qc_stat_20260120.csv
+│   ├── QC_summary.ipynb
+│   ├── QC_summary.png
+│   ├── QC_summary_v2.png
+│   └── QC_summary_v3_group_by_CDS_tag_counts.png
+├── sample_info
+│   ├── Sample-info.html
+│   ├── Sample-info-IBD-2025-10-28-PLei-v1.xlsx
+│   ├── Sample-info-IBD-2026-01-20-PLei-v2.xlsx
+│   ├── Sample-info-IBD-2026-01-20-YanYang.csv
+│   ├── Sample-info-IBD-2026-01-20-YY-PL-merged.csv
+│   ├── Sample-info-IBD-2026-01-23-YanYang.csv
+│   ├── Sample-info-IBD-2026-03-06-clean.csv
+│   ├── Sample-info.ipynb
+│   ├── Sample-info.png
+│   └── Sample-info.Rmd
+└── stool_water_2025_09_26
+    ├── clinical_information.csv
+    ├── combined_counts.tsv
+    ├── combined_qc.csv
+    └── combined_tpm.tsv
+
+9 directories, 59 files

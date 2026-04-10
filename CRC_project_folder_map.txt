@@ -1,0 +1,256 @@
+######
+Path to the directory: /home/leipinji/results/CRC_project
+######
+├── codes
+│   ├── functions.R
+│   ├── htseq-count-summary.Rmd
+│   ├── parse_bam_file_paths.Rmd
+│   ├── RNASeq_Sample_Correlation.Rmd
+│   ├── top10_gene_frequency.Rmd
+│   └── violinPlot.Rmd
+├── CRC_project_folder_map.txt
+├── data
+│   ├── biomarkers
+│   │   ├── biomarker_G6.csv
+│   │   ├── biomarker_G9.csv
+│   │   ├── biomarker_PWY_LH_15.csv
+│   │   └── code2name.csv
+│   ├── clinical
+│   │   ├── clinical_20251111.csv
+│   │   ├── POC3_plus_clinical_information_batch1-5.csv
+│   │   └── POC3_plus_clinical_information_updata_20260113.xlsx
+│   ├── pred
+│   │   └── from_yanyang
+│   │       └── v1_v2_120samples_proba.csv
+│   └── qPCR
+│       ├── from_haijiu
+│       │   ├── POC3_plus_G6_raw_data_combined_20250904.csv
+│       │   ├── POC3_plus_G6_raw_data_combined_20260123.xlsx
+│       │   ├── POC3_plus_G7_raw_data_combined.xlsx
+│       │   └── POC3_plus_G9_raw_data_combined_20260126.xlsx
+│       └── from_yanyang
+│           ├── G6_364.csv
+│           ├── POC3_plus_G6_raw_data_combined_20250904.csv
+│           ├── POC3_plus_G6_raw_data_combined.csv
+│           └── POC3_plus_G7_raw_data_combined.csv
+├── deconvolution
+│   ├── immunedeconv
+│   │   └── immune_deconv.Rmd
+│   └── MuSiC2_deconv
+│       ├── bulk-eset.rds
+│       ├── Fadista_GSE50244bulkeset.rds
+│       ├── MuSiC2_deconv.Rmd
+│       └── Segerstolpe_sc_healthy.rds
+├── notes
+│   ├── demographic.html
+│   ├── demographic.Rmd
+│   ├── demographic_table.csv
+│   ├── qPCR_samples_files
+│   │   └── figure-gfm
+│   │       ├── pkgs-1.png
+│   │       └── pkgs-2.png
+│   ├── qPCR_samples.md
+│   ├── qPCR_samples.Rmd
+│   ├── qPCR_v1.Rmd
+│   ├── qPCR_v2_files
+│   │   └── figure-gfm
+│   │       ├── crc2_pred_compare-1.png
+│   │       ├── pred_diff_genes-1.png
+│   │       ├── pred_diff_genes-2.png
+│   │       ├── pred_same_genes-1.png
+│   │       ├── pred_same_genes-2.png
+│   │       ├── shared_sample_cor_v1-1.png
+│   │       ├── shared_sample_cor_v2-1.png
+│   │       ├── unnamed-chunk-3-1.png
+│   │       ├── unnamed-chunk-3-2.png
+│   │       └── unnamed-chunk-3-3.png
+│   ├── qPCR_v2.md
+│   └── qPCR_v2.Rmd
+└── results
+    ├── DEGs
+    │   ├── DEG_htseq_v11
+    │   │   ├── APL_sig_gene_AUC_ranking.png
+    │   │   ├── APL_target_capture_biomarkers_AUC_ranking.png
+    │   │   ├── APL_vs_NEG_DEG_FDR.05_VolcanoPlot.png
+    │   │   ├── APL_vs_NEG_DEGs.csv
+    │   │   ├── APL_vs_NEG_DEG_VolcanoPlot_color_split.png
+    │   │   ├── APL_vs_NEG_DEG_VolcanoPlot.png
+    │   │   ├── APL_vs_NEG_Sig_DEGs_AUC.csv
+    │   │   ├── APL_vs_NEG_Sig_DEGs.csv
+    │   │   ├── APL_vs_NEG_Sig_DEGs_FDR.05_AUC.csv
+    │   │   ├── APL_vs_NEG_Sig_DEGs_FDR.05.csv
+    │   │   ├── Biomarkers_CRC1_vs_APL2_FDR.05_vennDiaram.png
+    │   │   ├── Biomarkers_CRC1_vs_CRC2_FDR.05_vennDiaram.png
+    │   │   ├── Biomarkers_CRC1_vs_CRC2_vennDiaram.png
+    │   │   ├── Biomarkers_Top20_vs_Shared68_vennDiaram.png
+    │   │   ├── cpm.csv
+    │   │   ├── CRC1_and_CRC2_shared_biomarkers_heatmap.png
+    │   │   ├── CRC2_biomarker_v11.html
+    │   │   ├── CRC2_biomarker_v11.Rmd
+    │   │   ├── crc_qc_itrn25_itgn15_exon500k.csv
+    │   │   ├── CRC_sig_gene_AUC_ranking.png
+    │   │   ├── CRC_target_capture_biomarkers_AUC_ranking.png
+    │   │   ├── CRC_vs_APL_DEG_FDR.05_VolcanoPlot.png
+    │   │   ├── CRC_vs_APL_DEGs.csv
+    │   │   ├── CRC_vs_APL_DEG_VolcanoPlot_color_split.png
+    │   │   ├── CRC_vs_APL_DEG_VolcanoPlot.png
+    │   │   ├── CRC_vs_APL_Sig_DEGs_AUC.csv
+    │   │   ├── CRC_vs_APL_Sig_DEGs.csv
+    │   │   ├── CRC_vs_APL_Sig_DEGs_FDR.05_AUC.csv
+    │   │   ├── CRC_vs_APL_Sig_DEGs_FDR.05.csv
+    │   │   ├── CRC_vs_NEG_DEG_FDR.05_VolcanoPlot.png
+    │   │   ├── CRC_vs_NEG_DEGs.csv
+    │   │   ├── CRC_vs_NEG_DEG_VolcanoPlot_color_split.png
+    │   │   ├── CRC_vs_NEG_DEG_VolcanoPlot.png
+    │   │   ├── CRC_vs_NEG_Sig_DEGs_AUC.csv
+    │   │   ├── CRC_vs_NEG_Sig_DEGs.csv
+    │   │   ├── CRC_vs_NEG_Sig_DEGs_FDR.05_AUC.csv
+    │   │   ├── CRC_vs_NEG_Sig_DEGs_FDR.05.csv
+    │   │   ├── FIT_test_performance.html
+    │   │   ├── FIT_test_performance.Rmd
+    │   │   ├── G6_exp_mat.csv
+    │   │   ├── Hemoglobin_and_Transferrin_ROC.png
+    │   │   ├── Hemoglobin_ROC.png
+    │   │   ├── htseqCount_matrix_MapQ30.csv
+    │   │   ├── LibName.csv
+    │   │   ├── metaData.csv
+    │   │   ├── Number_of_detected_genes_boxplot.png
+    │   │   ├── PCA_by_factoextra_top100_gene_color_by_DeliverDate.png
+    │   │   ├── PCA_by_factoextra_top100_gene.png
+    │   │   ├── PCA_by_top100_gene.png
+    │   │   ├── PCA_by_top200_gene.png
+    │   │   ├── Performance_selected_DEGs_in_APL.html
+    │   │   ├── Performance_selected_DEGs_in_APL.Rmd
+    │   │   ├── Performance_selected_DEGs_in_CRC.html
+    │   │   ├── Performance_selected_DEGs_in_CRC.Rmd
+    │   │   └── Transferrin_ROC.png
+    │   └── DEG_htseq_v12_CRC_IBD
+    │       ├── BFx_analysis_CRC_IBD_DDx_files
+    │       ├── BFx_analysis_CRC_IBD_DDx.md
+    │       ├── BFx_analysis_CRC_IBD_DDx.Rmd
+    │       ├── cpm.csv
+    │       ├── CRC_vs_IBD_DEGs.csv
+    │       ├── CRC_vs_IBD_GO_BP.png
+    │       ├── CRC_vs_IBD_GSEA.png
+    │       ├── CRC_vs_IBD_Sig_DEGs_AUC.csv
+    │       ├── CRC_vs_IBD_Sig_DEGs.csv
+    │       ├── CRC_vs_IBD_VolcanoPlot_color_split.png
+    │       ├── IBD_vs_NEG_DEGs.csv
+    │       ├── IBD_vs_NEG_GO_BP.png
+    │       ├── IBD_vs_NEG_GSEA.png
+    │       ├── IBD_vs_NEG_Sig_DEGs_AUC.csv
+    │       ├── IBD_vs_NEG_Sig_DEGs.csv
+    │       ├── IBD_vs_NEG_VolcanoPlot_color_split.png
+    │       ├── PCA_by_factoextra_top100_gene_p1_exclude_APL_highlight_samples.png
+    │       ├── PCA_by_factoextra_top100_gene_p1_exclude_APL.png
+    │       ├── PCA_by_factoextra_top100_gene_p1.png
+    │       ├── PCA_by_factoextra_top100_gene_p2.png
+    │       ├── PCA_by_factoextra_top100_gene_p3.png
+    │       └── sample_counts.csv
+    ├── qc
+    │   ├── Mapping_QC_summary_v1
+    │   │   ├── CRC_QC_scatterPlot.png
+    │   │   ├── CRC_QC_scatterPlot_v2.png
+    │   │   ├── CRC_QC_summary.html
+    │   │   ├── CRC_QC_summary.Rmd
+    │   │   ├── QC_summary.ipynb
+    │   │   ├── QC_summary_Mapping_Rate.png
+    │   │   ├── QC_summary.png
+    │   │   ├── QC_summary_v2.png
+    │   │   └── QC_summary_v3_group_by_CDS_tag_counts.png
+    │   ├── Mapping_QC_summary_v2
+    │   │   ├── qc_comb_20251112.csv
+    │   │   ├── qc_comb_20251118
+    │   │   ├── qc_comb_20251118.csv
+    │   │   ├── qc_comb_20251120
+    │   │   ├── qc_comb_20251120.csv
+    │   │   ├── qc_comb.Rmd
+    │   │   ├── qc_comb_with_DNase
+    │   │   ├── qc_comb_with_DNase_after_htseq
+    │   │   ├── qc_comb_with_DNase_after_htseq.csv
+    │   │   ├── qc_comb_with_DNase.csv
+    │   │   ├── qc_comb_without_DNase
+    │   │   ├── qc_comb_without_DNase.csv
+    │   │   ├── qc_comb_without_DNase_high_exon_tags
+    │   │   ├── qc_comb_without_DNase_high_exon_tags.csv
+    │   │   ├── qc_stat_20251105
+    │   │   ├── qc_stat_20251105.csv
+    │   │   ├── qc_stat_20251110
+    │   │   ├── qc_stat_20251110.csv
+    │   │   ├── qc_stat_20251111
+    │   │   ├── qc_stat_20251111.csv
+    │   │   ├── qc_stat_20251112
+    │   │   ├── qc_stat_20251112.csv
+    │   │   ├── qc_stat_20251117
+    │   │   ├── qc_stat_20251117.csv
+    │   │   ├── qc_stat_20251118
+    │   │   ├── qc_stat_20251118.csv
+    │   │   ├── qc_stat_20251120
+    │   │   ├── qc_stat_20251120.csv
+    │   │   ├── qc_stat_20251127
+    │   │   ├── qc_stat_20251127.csv
+    │   │   └── Subset_Samples.Rmd
+    │   └── Mapping_QC_summary_v3
+    │       ├── crc_qc_all.csv
+    │       └── QC_for_BD.Rmd
+    ├── RT-PCR_performance
+    │   ├── CRC_all_combination_features_performance.png
+    │   ├── CRC_features
+    │   │   ├── nohup.out
+    │   │   ├── output_CRC_all_combination_features.csv
+    │   │   ├── output_CRC_features.csv
+    │   │   ├── run_all_combination.sh
+    │   │   └── run.sh
+    │   ├── crc_subgroup_performance
+    │   │   ├── classifier.py
+    │   │   ├── crc_subgroup_perf_func.py
+    │   │   └── crc_subgroup_perf.ipynb
+    │   ├── CRC_v1.0_panel_prediction.csv
+    │   ├── CRC_v1.0_panel_ROC_curve.png
+    │   ├── CRC_v2.0_panel_prediction.csv
+    │   ├── CRC_v2.0_panel_ROC_curve.png
+    │   ├── G6_and_G9_merged_APL_gene_expr.csv
+    │   ├── G6_and_G9_merged_CRC_gene_expr.csv
+    │   ├── G6_and_G9_merged_gene_expr.csv
+    │   ├── G6_G7_G9_Sample_pie_chart.png
+    │   ├── performance_crcv1_crcv2_troubleshooting
+    │   │   ├── CRC_v1_364_ROC_curve.png
+    │   │   ├── CRC_v1_364_ROC_curve_same_genes.png
+    │   │   ├── CRC_v2_120_ROC_curve.png
+    │   │   └── CRC_v2_120_ROC_curve_same_genes.png
+    │   ├── POC3_plus_G6_and_G9_CRC_optimal_biomarkers_performance.csv
+    │   ├── POC3_plus_G6_and_G9_CRC_optimal_biomarkers_performance.png
+    │   ├── POC3_plus_G6_and_G9_performance.csv
+    │   ├── POC3_plus_G6_and_G9_performance.png
+    │   ├── POC3_plus_G6_performance.csv
+    │   ├── POC3_plus_G6_performance.png
+    │   ├── POC3_plus_G7_performance.csv
+    │   ├── POC3_plus_G7_performance.png
+    │   ├── POC3_plus_G9_performance.csv
+    │   ├── POC3_plus_G9_performance.png
+    │   ├── qPCR.Rmd
+    │   ├── qPCR_samples_files
+    │   │   └── figure-gfm
+    │   ├── qPCR_samples.md
+    │   ├── qPCR_samples.Rmd
+    │   ├── RNASeq_PCR_overlap_samples.png
+    │   ├── RT_PCR_delta_Ct_ROC_curves_APL_only.png
+    │   ├── RT_PCR_delta_Ct_ROC_curves_CRC_APL_Aggr.png
+    │   ├── RT_PCR_delta_Ct_ROC_curves_CRC_only.png
+    │   ├── RT_PCR_G6_G7_G9_overlap_samples.png
+    │   ├── RT_PCR_raw_Ct_ROC_curves_APL_only.png
+    │   ├── RT_PCR_raw_Ct_ROC_curves_CRC_APL_Aggr.png
+    │   └── RT_PCR_raw_Ct_ROC_curves_CRC_only.png
+    └── Tracells_Halpern2025
+        ├── 41598_2025_17411_MOESM2_ESM_Ribosomal_depletion.xlsx
+        ├── 41598_2025_17411_MOESM4_ESM_CRC_and_Ctrl.xlsx
+        ├── cpm_tracells.csv
+        ├── Stool_CRC_vs_Stool_Control_DEGs.csv
+        ├── Stool_CRC_vs_Stool_Control_Sig_DEGs_AUC.csv
+        ├── Stool_CRC_vs_Stool_Control_Sig_DEGs.csv
+        ├── Tracells_analysis.Rmd
+        ├── Tumor_tissue_vs_Healthy_adj_DEGs.csv
+        ├── Tumor_tissue_vs_Healthy_adj_Sig_DEGs_AUC.csv
+        └── Tumor_tissue_vs_Healthy_adj_Sig_DEGs.csv
+
+47 directories, 204 files
